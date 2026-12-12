@@ -8,15 +8,15 @@
 
 <!-- user-levels:start -->
 <details>
-<summary>읽기 수준 선택</summary>
+<summary><strong>읽기 수준 선택</strong></summary>
 
 | 레벨 | 읽는 목적 |
-| --- | --- |
-| [LEVEL 1 - Beginner](../../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | 목적과 입력·출력을 쉬운 말로 이해하기 |
-| [LEVEL 2 - Explorer](../../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | 주요 기능과 전체 처리 흐름 살펴보기 |
-| [LEVEL 3 - Practitioner](../../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | 설정·실행 순서와 결과 확인하기 |
-| [LEVEL 4 - Advanced](../../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | 구현 선택과 조건·한계 비교하기 |
-| [LEVEL 5 - Expert](../../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | 세부 근거와 재현 조건 검토하기 |
+| :---: | :--- |
+| **[LEVEL 1 - Beginner](../../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)** | 목적과 입력·출력을 쉬운 말로 이해하기 |
+| **[LEVEL 2 - Explorer](../../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)** | 주요 기능과 전체 처리 흐름 살펴보기 |
+| **[LEVEL 3 - Practitioner](../../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)** | 설정·실행 순서와 결과 확인하기 |
+| **[LEVEL 4 - Advanced](../../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)** | 구현 선택과 조건·한계 비교하기 |
+| **[LEVEL 5 - Expert](../../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)** | 세부 근거와 재현 조건 검토하기 |
 
 </details>
 <!-- user-levels:end -->
@@ -37,7 +37,10 @@ Unity를 흉내 내어 컴파일하거나 실행하지 않습니다.
 이미 포함된 `Assets/Scenes/Main.unity`와 `Interface.prefab`을 사용합니다.  
 씬 재구성은 기존 사용자 씬을 백업하는 C# Editor 빌더에서 수행합니다.
 
+<img src="../../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 보호장치
+
 기본 실행은 거부됩니다. 사용자 조정값을 덮어쓸 수 있으므로 **원본 프로젝트와 다른 백업 복사본**에서만 다음 순서로 사용합니다.
 
 ```sh

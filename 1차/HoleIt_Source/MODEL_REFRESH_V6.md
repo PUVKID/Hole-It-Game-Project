@@ -6,7 +6,10 @@
 
 # Superseded note
 
-This file is retained for history.
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**This file is retained for history.**
 
 The current source package is Model Refresh V7.
 

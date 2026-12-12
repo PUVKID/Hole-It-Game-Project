@@ -8,15 +8,15 @@
 
 <!-- user-levels:start -->
 <details>
-<summary>읽기 수준 선택</summary>
+<summary><strong>읽기 수준 선택</strong></summary>
 
 | 레벨 | 읽는 목적 |
-| --- | --- |
-| [LEVEL 1 - Beginner](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | 목적과 입력·출력을 쉬운 말로 이해하기 |
-| [LEVEL 2 - Explorer](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | 주요 기능과 전체 처리 흐름 살펴보기 |
-| [LEVEL 3 - Practitioner](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | 설정·실행 순서와 결과 확인하기 |
-| [LEVEL 4 - Advanced](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | 구현 선택과 조건·한계 비교하기 |
-| [LEVEL 5 - Expert](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | 세부 근거와 재현 조건 검토하기 |
+| :---: | :--- |
+| **[LEVEL 1 - Beginner](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)** | 목적과 입력·출력을 쉬운 말로 이해하기 |
+| **[LEVEL 2 - Explorer](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)** | 주요 기능과 전체 처리 흐름 살펴보기 |
+| **[LEVEL 3 - Practitioner](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)** | 설정·실행 순서와 결과 확인하기 |
+| **[LEVEL 4 - Advanced](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)** | 구현 선택과 조건·한계 비교하기 |
+| **[LEVEL 5 - Expert](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)** | 세부 근거와 재현 조건 검토하기 |
 
 </details>
 <!-- user-levels:end -->
@@ -27,17 +27,23 @@
 
 게임 내 독자 타이틀은 **POCKET PIT**, 프로젝트 및 Editor 메뉴 이름은 기존 **HoleIt**을 유지했습니다.
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 먼저 확인할 검증 범위
 
 이 인계본은 구현 파일 작성 및 오프라인 정적 검증을 마친 상태입니다.
 
-작업 환경에 Unity Editor, C# 컴파일러, Android 빌드 모듈이 없어 Unity 임포트·C# 컴파일·셰이더 컴파일·실제 플레이·APK 빌드는 수행하지 못했습니다. 출시 검증이 끝난 실행 빌드 또는 무오류 보증본으로 해석하면 안 됩니다.
+작업 환경에 Unity Editor, C# 컴파일러, Android 빌드 모듈이 없어 Unity 임포트·C# 컴파일·셰이더 컴파일·실제 플레이·APK 빌드는 수행하지 못했습니다.
+
+출시 검증이 끝난 실행 빌드 또는 무오류 보증본으로 해석하면 안 됩니다.
 
 `Main.unity`, `.prefab`, `.asset`는 실제로 포함되어 있으나 Unity 외부에서 텍스트 직렬화로 작성했습니다.
 
 파일·참조·메시 버 퍼 검사를 통과한 것과 Unity가 성공적으로 임포트/실행한 것은 다릅니다.
 
 자세한 결과는 `BUILD_REPORT.md`, `Documentation/STATIC_VALIDATION.json`, `Documentation/KNOWN_LIMITATIONS.md`에 있습니다.
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 1. 열기 및 첫 실행
 
@@ -55,6 +61,8 @@ Main 씬이 없을 때 기존 첫 실행 설정 흐름이 프로젝트 구성을
 Main이 있으면 자동으로 덮어 쓰지 않습니다.  
 `HoleIt > 1. 프로젝트 전체 구성`은 필요할 때 수동 실행하며, 기존 씬을 백업하고 재구성합니다.  
 이 Editor 경로 역시 실제 실행 검증은 필요합니다.
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 2. 게임 구성
 
@@ -89,6 +97,8 @@ Main이 있으면 자동으로 덮어 쓰지 않습니다.
 
 일부 제공 모델은 편집용 카탈로그에 포함되지만 기본 캠페인의 목표에는 사용되지 않습니다. 모든 51 종이 각 레벨에 배치되는 것은 아닙니다.
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 3. 조작과 UI
 
 기본 조작은 **Drag**입니다.  
@@ -112,6 +122,8 @@ UI 위에서 시작한 입력은 게임 이동으로 전달하지 않으며, 멀
 
 Safe Area와 Canvas Scaler를 사용하며 짧은 화면에서는 전체 논리 레이아웃을 축소합니다.  
 5가지 화면/인셋 조합의 수 식 검사를 수행했으나 실제 기기 UI와 터치는 별도 확인해야 합니다.
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 4. Tier·흡수·보상 규칙
 
@@ -155,6 +167,8 @@ Safe Area와 Canvas Scaler를 사용하며 짧은 화면에서는 전체 논리 
 시간 부스터는 기본 **8초**를 추가합니다.  
 시간 제한이 없는 1·2 레벨에서는 일반 점수/성장만 반영하며 타이머를 시작하지 않습니다.  
 10초 이하 경고는 상태 전환 시 관리합니다.
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 5. 주요 데이터 편집
 
@@ -204,6 +218,8 @@ Tier, 수량, 반지름, 맵 크기 또는 미션을 수정한 뒤에는 반드�
 특히 `Blocked`에서는 낮은 Tier 목표를 통해 높은 Tier 목표까지 성장할 수 있어야 합니다.  
 목표 수량만 충분하다고 완료 가능성이 보장되지 않습니다.
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 6. 저장 정책
 
 새 저장에서는 레벨 1부터 시작하며 클리어 시 다음 레벨을 해 금합니다.  
@@ -217,6 +233,8 @@ TOP 3는 **각 레벨의 클리어 점수**를 내림차순으로 저장합니�
 테스트는 사용한 키를 백업/복구하는 코드로 작성했고 `PlayerPrefs.DeleteAll()`로 사용자의 전체 저장을 초기화하지 않습니다.
 
 테스트 실행 자체는 이번 환경에서 하지 못했습니다.
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 7. Editor 도구와 재구성 범위
 
@@ -247,6 +265,8 @@ Python은 정상적인 Unity 실행에 필요하지 않습니다.
 6개 ThemeData까지 삭제했다면 원본 ZIP에서 복원하거나 보호된 오프라인 캠페인 생성기를 사용해야 합니다.  
 완성 UI 프리팹도 제출 본을 보존하는 것이 기본입니다.
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 8. 검증 실행
 
 ### 오프라인 정적 검사
@@ -274,7 +294,9 @@ PlayMode 테스트는 Main을 단일 씬으로 로드하므로 현재 테스트 
 
 ### 명령행 실행
 
-같은 프로젝트를 Editor와 배치 프로세스에서 동시에 열지 않습니다. Windows PowerShell 예:
+**같은 프로젝트를 Editor와 배치 프로세스에서 동시에 열지 않습니다.**
+
+Windows PowerShell 예:
 
 ```powershell
 $env:UNITY_EDITOR="C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Unity.exe"
@@ -291,6 +313,8 @@ Linux/macOS는 `UNITY_EDITOR`를 설정한 뒤 `bash Tools/unity.sh validate` �
 PowerShell 래퍼는 작성만 했고 이 환경에서 실행하지 않았습니다.
 
 배치 PlayMode/에셋 재생성에는 환경에 따라 그래픽 표시 장치가 필요할 수 있습니다.
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 9. Android APK
 
@@ -314,6 +338,8 @@ Editor의 활성 빌드 대상이 Android가 아니면 전환 후 재컴 파일�
 빌드가 실제 성공하면 기본 출력 경로는 `Builds/Android/HoleIt.apk`입니다.  
 Editor 메뉴는 모듈, 씬, 패키지명, 화면 방향, IL2CPP/ARM64 및 빌드 결과와 파일 존재 여부를 검사하도록 작성했습니다.  
 모듈·라이선스·도구가 없으면 실패 원인을 보고하고 APK 성공을 표시하지 않습니다.
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 10. 파일 구조와 유지보수
 

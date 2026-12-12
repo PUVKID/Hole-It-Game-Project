@@ -17,15 +17,18 @@ A Unity game in which you grow by absorbing objects.
 
 <!-- project-levels:start -->
 <a id="읽는-수준-선택"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Choose a reading level
 
 | Level | What this guide covers |
-| --- | --- |
-| [LEVEL 1 - Beginner (Korean source)](../docs/읽기안내/레벨1.md) | Unfamiliar terms explained alongside actual behavior, examples, and easily misunderstood limits. |
-| [LEVEL 2 - Explorer (Korean source)](../docs/읽기안내/레벨2.md) | Inputs, processing, outputs, connections between features, and changes across revisions. |
-| [LEVEL 3 - Practitioner (Korean source)](../docs/읽기안내/레벨3.md) | Prerequisites, usage steps, settings, results, and how to check failures. |
-| [LEVEL 4 - Advanced (Korean source)](../docs/읽기안내/레벨4.md) | Module design, state transitions, verification boundaries, and implementation choices. |
-| [LEVEL 5 - Expert (Korean source)](../docs/읽기안내/레벨5.md) | Actual code, protocols, settings, full comparisons, and measurement evidence. |
+| :--- | :--- |
+| **[Level 1 · Beginner](docs/levels/level1.md)**<br>[한국어](../docs/읽기안내/레벨1.md) | Unfamiliar terms explained alongside actual behavior, examples, and easily misunderstood limits. |
+| **[Level 2 · Explorer](docs/levels/level2.md)**<br>[한국어](../docs/읽기안내/레벨2.md) | Inputs, processing, outputs, connections between features, and changes across revisions. |
+| **[Level 3 · Practitioner](docs/levels/level3.md)**<br>[한국어](../docs/읽기안내/레벨3.md) | Prerequisites, usage steps, settings, results, and how to check failures. |
+| **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/읽기안내/레벨4.md) | Module design, state transitions, verification boundaries, and implementation choices. |
+| **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/읽기안내/레벨5.md) | Actual code, protocols, settings, full comparisons, and measurement evidence. |
 
 Every guide covers the same project and all revisions. The existing detailed body is retained below.
 <!-- project-levels:end -->
@@ -43,6 +46,9 @@ Every guide covers the same project and all revisions. The existing detailed bod
 <a name="implementation-details"></a>
 <a name="-두-구현-계열과-게임-상태"></a>
 <a id="두-구현-계열과-게임-상태"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Two implementation families and game states
 
 In the early product family, `GameManager` connects input, missions, levels, the hole, and UI references.
@@ -55,12 +61,14 @@ The preserved revision 8 Reference implementation and the 8 product scripts in r
 
 The product GameManager state flow is as follows.
 
-- Startup: after checking required references and the growth table, transitions through Loading → Title → Ready → Playing.
-- Collection and ending: applies the consumed object's score, growth, and mission effects. Completing the goal leads through Clearing → LevelClear; running out of time leads to Failed.
-- Rewards: SessionId and reward-ownership checks block duplicate grants by pooled objects from previous sessions.
-- Pause: Pause sets the time scale to 0 and stops input; Resume restores a scale of 1 and returns to Playing. Losing focus also pauses the game.
+- **Startup**: after checking required references and the growth table, transitions through Loading → Title → Ready → Playing.
+- **Collection and ending**: applies the consumed object's score, growth, and mission effects. Completing the goal leads through Clearing → LevelClear; running out of time leads to Failed.
+- **Rewards**: SessionId and reward-ownership checks block duplicate grants by pooled objects from previous sessions.
+- **Pause**: Pause sets the time scale to 0 and stops input; Resume restores a scale of 1 and returns to Playing. Losing focus also pauses the game.
 
-Reference revision 8 changes entry/exit triggers, delayed growth, and an open circular gauge. Activating 25 objects per frame and a 0.3-second growth delay are processing settings; they do not indicate actual FPS or a limit on the total number of rigidbodies.
+Reference revision 8 changes entry/exit triggers, delayed growth, and an open circular gauge.
+
+Activating 25 objects per frame and a 0.3-second growth delay are processing settings; they do not indicate actual FPS or a limit on the total number of rigidbodies.
 
 Profiles, currency, hearts, and attendance are local game state, distinct from server payments or account synchronization.
 
@@ -78,6 +86,9 @@ The independent guides below connect each revision's catalog, physics, and stora
 <a name="latest-changes"></a>
 <a name="-최신차수에서-달라진-점"></a>
 <a id="최신차수에서-달라진-점"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## What changed in the latest revision
 
 **Revision 8 · latest preserved Reference implementation** — actual collection triggers, delayed growth, and an open circular gauge
@@ -91,6 +102,7 @@ The separate [revision 9 materials (Korean source)](../docs/versions/9차.md) ar
 
 <a name="-차수-바로가기"></a>
 <a id="차수-바로가기"></a>
+
 ### Revision shortcuts
 
 [Revision 1 (Korean source)](../docs/versions/1%EC%B0%A8.md) · [Revision 2 (Korean source)](../docs/versions/2%EC%B0%A8.md) · [Revision 3 (Korean source)](../docs/versions/3%EC%B0%A8.md) · [Revision 4 (Korean source)](../docs/versions/4%EC%B0%A8.md) · [Revision 5 (Korean source)](../docs/versions/5%EC%B0%A8.md) · [Revision 6 (Korean source)](../docs/versions/6%EC%B0%A8.md) · [Revision 7 (Korean source)](../docs/versions/7%EC%B0%A8.md) · [Revision 8 (Korean source)](../docs/versions/8%EC%B0%A8.md)
@@ -98,28 +110,34 @@ The separate [revision 9 materials (Korean source)](../docs/versions/9차.md) ar
 Documents game implementations and changes across revisions 1–8.
 
 | Interest | Shortcut |
-| --- | --- |
-| Read the code first | [Latest original folder (Korean source)](../8%EC%B0%A8/) |
-| What changed from before? | [Revision explanations and evidence (Korean source)](../docs/VERSIONS.md) |
-| How do I run it? | [Prerequisites and execution constraints](#quick-start) |
+| :--- | :--- |
+| **Read the code first** | [Latest original folder (Korean source)](../8%EC%B0%A8/) |
+| **What changed from before?** | [Revision explanations and evidence (Korean source)](../docs/VERSIONS.md) |
+| **How do I run it?** | [Prerequisites and execution constraints](#quick-start) |
 
 <a name="preview"></a>
 <a name="input-processing-output"></a>
 <a name="-입력처리출력"></a>
 <a id="입력처리출력"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Input, processing, and output
 
 | Stage | What this project covers |
-| --- | --- |
-| Input | Touch input, level layouts, and objects |
-| Processing | Unity movement, collisions, absorption, growth, levels, and local rewards |
-| Output | Game screen, progress state, and local saving |
+| :---: | :--- |
+| **Input** | Touch input, level layouts, and objects |
+| **Processing** | Unity movement, collisions, absorption, growth, levels, and local rewards |
+| **Output** | Game screen, progress state, and local saving |
 
 ---
 
 <a name="introduction"></a>
 <a name="-프로젝트-소개"></a>
 <a id="프로젝트-소개"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Project introduction
 
 This project records the development of a game where you move a hole, absorb objects, and grow.
@@ -127,13 +145,13 @@ This project records the development of a game where you move a hole, absorb obj
 It contains multiple revisions of game code, from the early `GameManager` and mission structure to later `ReferenceGame` implementations. The latest public code package divides game state, levels, physics, and presentation into partial classes and manages profile and attendance data in separate classes.
 
 | Feature | Implementation |
-| --- | --- |
-| Absorption and growth | Hole movement, object processing, and growth indicators |
-| Level progression | Campaign and level configuration and state management |
-| Screen structure | Home, play, profile, attendance, and status indicators |
-| Physics | Interactions between objects, the floor, and the hole |
-| Currency and hearts | Coin, booster, and heart holdings and updates |
-| Daily attendance | One claim per local date and a cumulative cycle |
+| :--- | :--- |
+| **Absorption and growth** | Hole movement, object processing, and growth indicators |
+| **Level progression** | Campaign and level configuration and state management |
+| **Screen structure** | Home, play, profile, attendance, and status indicators |
+| **Physics** | Interactions between objects, the floor, and the hole |
+| **Currency and hearts** | Coin, booster, and heart holdings and updates |
+| **Daily attendance** | One claim per local date and a cumulative cycle |
 
 ```mermaid
 flowchart LR
@@ -150,6 +168,9 @@ flowchart LR
 <a name="repository-structure"></a>
 <a name="-저장소-구성"></a>
 <a id="저장소-구성"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Repository structure
 
 The main code paths are as follows.
@@ -180,6 +201,9 @@ The main code paths are as follows.
 <a name="implementation"></a>
 <a name="-주요-기술과-차수-구분"></a>
 <a id="주요-기술과-차수-구분"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Main technologies and revision distinctions
 
 The game consists of Unity C# components, with Editor tools for build preparation. Revision 8 instructions assume Unity `6000.3.6f1` and Android Build Support.
@@ -190,6 +214,7 @@ Game code and development tools are included. Execution requires models, texture
 
 <a name="️-1차부터-8차까지-달라진-점"></a>
 <a id="1차부터-8차까지-달라진-점"></a>
+
 ### Changes from revision 1 through revision 8
 
 **Revision:** 1
@@ -220,27 +245,35 @@ Game code and development tools are included. Execution requires models, texture
 
 **Implementation changes:** Retains rigidbodies/colliders for all placed objects, actual trigger-based collection events, delayed growth, an open circular gauge, and visibility checks using full bounding boxes.
 
-Revision 8 activation of 25 objects per frame is not a total rigidbody cap. The 384-rigidbody pool limit and substitute falling of some remote objects that remained through revision 7 are not described as revision 8 behavior. The early orthographic camera and later perspective camera, and revision 1 movement speed of 8 versus the default 2.6 from revision 7 onward, also belong to different implementations.
+Revision 8 activation of 25 objects per frame is not a total rigidbody cap.
+
+The 384-rigidbody pool limit and substitute falling of some remote objects that remained through revision 7 are not described as revision 8 behavior.
+
+The early orthographic camera and later perspective camera, and revision 1 movement speed of 8 versus the default 2.6 from revision 7 onward, also belong to different implementations.
 
 <a name="-성장카메라물리-구성"></a>
 <a id="성장카메라물리-구성"></a>
+
 ### Growth, camera, and physics configuration
 
 Revision 8 `ReferenceGrowthProgress` accumulates collection scores and applies the next growth stage after 0.3 seconds. The progress ring uses a 128-segment mesh, and `ReferencePhysicsTrigger` forwards entry/exit events to the game owner.
 
 | Setting | Later Reference code value |
-| --- | --- |
-| Physical growth-stage cap | 10 |
-| Movement speed | Starts at 2.6, increases by 0.442 per stage, boost multiplier 1.3 |
-| Camera field of view | 25 → 44, transition 0.3 seconds |
-| Gravity and physics interval | 35, 0.02 seconds |
-| Growth presentation | Enlarges for 0.3 seconds, then restores over 0.15 seconds |
+| :--- | :--- |
+| **Physical growth-stage cap** | 10 |
+| **Movement speed** | Starts at 2.6, increases by 0.442 per stage, boost multiplier 1.3 |
+| **Camera field of view** | 25 → 44, transition 0.3 seconds |
+| **Gravity and physics interval** | 35, 0.02 seconds |
+| **Growth presentation** | Enlarges for 0.3 seconds, then restores over 0.15 seconds |
 
 Some implementation comments record referenced original data and RVAs. The Android build script's 500MB condition checks the size of the package including all assets.
 
 <a name="quick-start"></a>
 <a name="-빠른-시작"></a>
 <a id="빠른-시작"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Quick start
 
 1. First check `8차/Source/README.txt` and the implementation of the revision you will use.
@@ -255,30 +288,42 @@ cd "8차/Source"
 .\Build-Android.ps1 -UnityPath "C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Unity.exe"
 ```
 
-Besides the source, the build requires that revision's scenes, assets, and project settings. The script also checks the APK size condition for the original package including all assets.
+Besides the source, the build requires that revision's scenes, assets, and project settings.
+
+The script also checks the APK size condition for the original package including all assets.
 
 <a name="data-settings"></a>
 <a name="-게임-데이터와-설정"></a>
 <a id="게임-데이터와-설정"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Game data and settings
 
 | Item | Revision 8 code value or behavior |
-| --- | --- |
-| Attendance cycle | 31 cumulative claims |
-| Attendance reward | 1,000 game coins |
-| Duplicate claims | Rejects another claim on the same local date |
-| Heart cap | 5 |
-| Heart recovery interval | 1,800 seconds |
-| Victory reward constant | 20 |
-| Booster price constant | 1,800 |
-| Heart refill price constant | 900 |
+| :--- | :--- |
+| **Attendance cycle** | 31 cumulative claims |
+| **Attendance reward** | 1,000 game coins |
+| **Duplicate claims** | Rejects another claim on the same local date |
+| **Heart cap** | 5 |
+| **Heart recovery interval** | 1,800 seconds |
+| **Victory reward constant** | 20 |
+| **Booster price constant** | 1,800 |
+| **Heart refill price constant** | 900 |
 
-Coins, hearts, unlocks, boosters, and attendance state are stored in local PlayerPrefs. Actual payments or server-linked currency are outside the implementation scope. Free play, challenges, and the normal campaign handle costs differently. Mission target counts and collection growth points are also managed separately.
+Coins, hearts, unlocks, boosters, and attendance state are stored in local PlayerPrefs. Actual payments or server-linked currency are outside the implementation scope.
 
-Querying attendance does not consume a reward; the claim function updates the date, cycle, and currency. This implementation uses the device's local date and is not a server-validated reward system. Early revisions' growth tables, missions, and level counts should not be applied unchanged to later revisions.
+Free play, challenges, and the normal campaign handle costs differently. Mission target counts and collection growth points are also managed separately.
+
+Querying attendance does not consume a reward; the claim function updates the date, cycle, and currency.
+
+This implementation uses the device's local date and is not a server-validated reward system.
+
+Early revisions' growth tables, missions, and level counts should not be applied unchanged to later revisions.
 
 <a name="-실행시험-범위"></a>
 <a id="실행시험-범위"></a>
+
 ### Execution and testing scope
 
 Unity compilation and play checks, Android builds, and actual-device performance evaluation are performed in their respective execution environments.
@@ -299,6 +344,7 @@ Android performance and normal joystick play are evaluated separately.
 
 <a name="️-편집기시험복구-도구를-사용할-때"></a>
 <a id="편집기시험복구-도구를-사용할-때"></a>
+
 ### Using Editor, testing, and recovery tools
 
 **Tool group:** Editor authoring tools
@@ -330,16 +376,19 @@ Android performance and normal joystick play are evaluated separately.
 <a name="troubleshooting"></a>
 <a name="️-문제-해결"></a>
 <a id="문제-해결"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Troubleshooting
 
 | Symptom | What to check |
-| --- | --- |
-| Does not open as a Unity project | Whether missing Packages, ProjectSettings, scenes, and resources have been prepared |
-| An earlier game configuration is generated | Whether the Builder you ran matches the selected revision |
-| Android build fails | Unity version and Android Build Support configuration |
-| Cannot claim attendance reward again | Whether it was already claimed on the same local date |
-| Screen or asset reference errors | The combination of resources and scripts for that revision |
-| Tests and device behavior differ | Distinguish source tests, Editor play, and actual-device checks |
+| :--- | :--- |
+| **Does not open as a Unity project** | Whether missing Packages, ProjectSettings, scenes, and resources have been prepared |
+| **An earlier game configuration is generated** | Whether the Builder you ran matches the selected revision |
+| **Android build fails** | Unity version and Android Build Support configuration |
+| **Cannot claim attendance reward again** | Whether it was already claimed on the same local date |
+| **Screen or asset reference errors** | The combination of resources and scripts for that revision |
+| **Tests and device behavior differ** | Distinguish source tests, Editor play, and actual-device checks |
 
 ---
 
@@ -352,25 +401,31 @@ Creating play through movement, absorption, and growth.
 <!-- apps-revision-audit -->
 <a name="-모든-차수보관본과-전체-차이"></a>
 <a id="모든-차수보관본과-전체-차이"></a>
+
+<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## All revisions, archives, and full differences
 
-Source, settings, resources, usage instructions, and design are preserved together for every revision. Each description distinguishes partial materials from actual product versions.
+**Source, settings, resources, usage instructions, and design are preserved together for every revision.**
+
+Each description distinguishes partial materials from actual product versions.
 
 | Revision/material | Material folder/original | Detailed description · preceding comparison and scope |
-| --- | --- | --- |
-| Revision 1 | [Material folder (Korean source)](../1%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/1%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/1%EC%B0%A8.md) |
-| Revision 2 | [Material folder (Korean source)](../2%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/2%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/2%EC%B0%A8.md) |
-| Revision 3 | [Material folder (Korean source)](../3%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/3%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/3%EC%B0%A8.md) |
-| Revision 4 | [Material folder (Korean source)](../4%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/4%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/4%EC%B0%A8.md) |
-| Revision 5 | [Material folder (Korean source)](../5%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/5%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/5%EC%B0%A8.md) |
-| Revision 6 | [Material folder (Korean source)](../6%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/6%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/6%EC%B0%A8.md) |
-| Revision 7 | [Material folder (Korean source)](../7%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/7%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/7%EC%B0%A8.md) |
-| Revision 8 | [Material folder (Korean source)](../8%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/8%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/8%EC%B0%A8.md) |
-| Revision 9 | [Material folder (Korean source)](../9%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/9%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/9%EC%B0%A8.md) |
-| Unique working code and documents | [Material folder (Korean source)](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) | [Detailed description (Korean source)](../docs/SOURCE_MATERIALS.md)<br>[Full comparison and scope (Korean source)](../docs/SOURCE_MATERIALS.md) |
+| :--- | :--- | :--- |
+| **Revision 1** | [Material folder (Korean source)](../1%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/1%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/1%EC%B0%A8.md) |
+| **Revision 2** | [Material folder (Korean source)](../2%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/2%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/2%EC%B0%A8.md) |
+| **Revision 3** | [Material folder (Korean source)](../3%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/3%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/3%EC%B0%A8.md) |
+| **Revision 4** | [Material folder (Korean source)](../4%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/4%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/4%EC%B0%A8.md) |
+| **Revision 5** | [Material folder (Korean source)](../5%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/5%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/5%EC%B0%A8.md) |
+| **Revision 6** | [Material folder (Korean source)](../6%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/6%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/6%EC%B0%A8.md) |
+| **Revision 7** | [Material folder (Korean source)](../7%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/7%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/7%EC%B0%A8.md) |
+| **Revision 8** | [Material folder (Korean source)](../8%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/8%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/8%EC%B0%A8.md) |
+| **Revision 9** | [Material folder (Korean source)](../9%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/9%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/9%EC%B0%A8.md) |
+| **Unique working code and documents** | [Material folder (Korean source)](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) | [Detailed description (Korean source)](../docs/SOURCE_MATERIALS.md)<br>[Full comparison and scope (Korean source)](../docs/SOURCE_MATERIALS.md) |
 
 <a name="️-차수별-화면과-검증-이미지"></a>
 <a id="차수별-화면과-검증-이미지"></a>
+
 ### Screens and verification images by revision
 
 [Original images, revision-specific sources, and file hashes (Korean source)](../docs/IMAGE_MATERIALS.md) provide screens and synthetic test inputs.

@@ -6,6 +6,11 @@
 
 # Hole It · Level 5 — Expert
 
-Test overlapping colliders and rapid pickups at different frame rates. Look for duplicate scoring and inconsistent growth.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Test overlapping colliders and rapid pickups at different frame rates.**
+
+Look for duplicate scoring and inconsistent growth.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)

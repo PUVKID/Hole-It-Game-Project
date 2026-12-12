@@ -6,6 +6,11 @@
 
 # Hole It · Level 2 — Explorer
 
-An object's size and position affect whether it can fall into the hole. Growth changes what the player can collect next.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**An object's size and position affect whether it can fall into the hole.**
+
+Growth changes what the player can collect next.
 
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)

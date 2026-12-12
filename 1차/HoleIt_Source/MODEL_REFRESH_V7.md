@@ -6,6 +6,8 @@
 
 # HoleIt — Model & Campaign Refresh V7
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Direction
 
 This refresh moves the project away from placeholder-looking primitive piles toward purpose-built stylized 3D mesh assets, richer per-object silhouettes, and a longer mission-based campaign.
@@ -13,6 +15,8 @@ This refresh moves the project away from placeholder-looking primitive piles tow
 The commercial game's proprietary meshes, textures, source code, level files, branding, and animation assets are not copied.
 
 The project recreates the public game-loop ideas with original models and data.
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## New model work
 
@@ -34,6 +38,8 @@ The builder merges visible parts by material to reduce draw calls.
 
 Colliders remain separate from render meshes so swallowed-object detection is still handled by the existing `EdibleObject`, `HoleSwallow`, and `HoleConsume` code.
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Campaign
 
 The campaign expands from 10 to **20 hand-designed level definitions** with fixed seeds, varied object groups, mission combinations, progression tiers and optional time-boost pickups.
@@ -41,17 +47,21 @@ The campaign expands from 10 to **20 hand-designed level definitions** with fixe
 Added themes include Food Truck, Garden Picnic, Red Car Rush, Fry Day, Green Corner, Toy Store, Candy Factory, Crossroads, Skyline Garden and Ultimate Mix.
 
 Core loop preserved / strengthened:
-- one-finger/fixed bottom-centre joystick control
-- mission-first target selection rather than mindlessly consuming every object
-- objects gated by hole size tier
-- smaller edible objects provide growth before larger required objects become accessible
-- sequential attraction/falling/consumption sequence
-- timer and optional time boosts
-- mission progress, score, clear/fail, pause and saved progression
+- **one-finger/fixed bottom-centre joystick control**
+- **mission-first target selection rather than mindlessly consuming every object**
+- **objects gated by hole size tier**
+- **smaller edible objects provide growth before larger required objects become accessible**
+- **sequential attraction/falling/consumption sequence**
+- **timer and optional time boosts**
+- **mission progress, score, clear/fail, pause and saved progression**
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## First open
 
-1. Extract to an ASCII-only path such as `C:\UnityProjects\HoleIt_Source`.
+1.
+
+Extract to an ASCII-only path such as `C:\UnityProjects\HoleIt_Source`.
 2. Open the folder containing `Assets`, `Packages`, and `ProjectSettings` in Unity Hub (Unity `6000.3.6f1`).
 3.
 
@@ -62,9 +72,11 @@ If `Assets/Scenes/Main.unity` is missing, the first-open editor bootstrap invoke
 5. To regenerate intentionally, back up any edits first, then select `HoleIt > 1. 프로젝트 전체 구성`.
 6. Build Android using `HoleIt > 2. Android APK 빌드`.
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## Validation status
 
-This packaging environment does not have Unity Editor available.
+**This packaging environment does not have Unity Editor available.**
 
 Structural/static checks were performed on the source tree, package manifest, shape coverage, object keys, level references, brace balance, and archive contents.
 
