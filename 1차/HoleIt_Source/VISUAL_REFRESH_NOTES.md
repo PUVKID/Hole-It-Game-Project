@@ -1,12 +1,9 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="VISUAL_REFRESH_NOTES.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&amp;view=doc&amp;file=1%EC%B0%A8%2FHoleIt_Source%2FVISUAL_REFRESH_NOTES.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="VISUAL_REFRESH_NOTES.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&amp;view=doc&amp;file=1%EC%B0%A8%2FHoleIt_Source%2FVISUAL_REFRESH_NOTES.md">웹에서 보기 ↗</a></p>
+<p><a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 # Hole It Visual Refresh + Fixed Joystick
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## What changed
 
@@ -16,8 +13,6 @@
 - **Updated procedural textures/material colours for a saturated violet checkerboard arena and cyan rim.**
 - Improved placeholder prop silhouettes with toy-like details: donut icing and centre, box lid braces, layered tree canopy, car wheels/windows/lights, and building windows.
 - Merged the LevelData recovery fix: generated levels now live under `Assets/HoleIt/Resources/Data/Levels`; runtime loads them if scene references are missing.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Apply to an existing copy
 
@@ -29,8 +24,6 @@ Back up the Unity project first.
 4. Import TMP Essential Resources if Unity asks for them (`Window > TextMeshPro > Import TMP Essential Resources`).
 5. Run `HoleIt > 1. 프로젝트 전체 구성`. This rebuilds `Assets/Scenes/Main.unity` and generated assets under `Assets/HoleIt/`; back up manually edited scenes/assets first.
 6. Open `Assets/Scenes/Main.unity`, inspect it in Play Mode, then run `HoleIt > 2. Android APK 빌드`.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Test status / limitations
 

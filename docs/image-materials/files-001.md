@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 1
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [76d39a7f3c49_Asset_Contact_Sheet.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/76d39a7f3c49_Asset_Contact_Sheet.png)
 
@@ -611,4 +607,3 @@
 **원본 차수·경로:** `7차/Previews/06-settings.png`
 
 **크기·SHA256:** 540×960 · 394,415 B<br>`ab1a793d8cd26e469b7b6cedcd1e312e8bf695c5935915915733a0e308a0bdef`
-

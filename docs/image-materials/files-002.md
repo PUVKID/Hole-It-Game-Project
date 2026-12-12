@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 2
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [b7f333a2dec5_07-levels.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/b7f333a2dec5_07-levels.png)
 
@@ -611,4 +607,3 @@
 **원본 차수·경로:** `9차/work/AndroidFinal/TestResults/Screenshots/04-settings.png`
 
 **크기·SHA256:** 540×960 · 102,031 B<br>`290eb666bfa51e53ec9f171328bd06e9a77e4822c84d691ab57d938df54504f1`
-

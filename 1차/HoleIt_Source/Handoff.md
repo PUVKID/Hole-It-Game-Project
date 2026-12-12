@@ -1,12 +1,9 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="Handoff.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&amp;view=doc&amp;file=1%EC%B0%A8%2FHoleIt_Source%2FHandoff.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="Handoff.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&amp;view=doc&amp;file=1%EC%B0%A8%2FHoleIt_Source%2FHandoff.md">웹에서 보기 ↗</a></p>
+<p><a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 # HoleIt — Handoff / Project Notes (V7)
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Current build scope
 
@@ -19,8 +16,6 @@ The project recreates the public core loop of a colorful mission-based black-hol
 **Unity Editor, Play Mode, Android build, and device runtime could not be run in this packaging environment.** The package was statically inspected only.
 
 Please treat successful local Unity compilation/scene generation as the final validation step, rather than assuming an APK has already been built.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## First open (do not skip)
 
@@ -35,8 +30,6 @@ The first-open hook detects a missing `Assets/Scenes/Main.unity`, generates all 
 5. If changing the generated project, back it up first. `HoleIt > 1. 프로젝트 전체 구성` regenerates the generated scene and data.
 6. For APK creation, install Android Build Support for this editor version and select `HoleIt > 2. Android APK 빌드`. Output path: `Builds/HoleIt.apk`.
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## V7 model / campaign refresh
 
 - **46 object specifications**, with unique keys and all spawn/mission references statically checked.
@@ -46,8 +39,6 @@ The first-open hook detects a missing `Assets/Scenes/Main.unity`, generates all 
 - **20 authored level definitions** are generated as ScriptableObjects, each with seeded object placement and 1–3 target missions. The later campaign includes Food Truck, Garden Picnic, Red Car Rush, Fry Day, Green Corner, Toy Store, Candy Factory, Crossroads, Skyline Garden and Ultimate Mix.
 - Gameplay includes a fixed bottom-centre virtual joystick, mission progress, size-tier growth/access rules, time pickups, sequential attraction/falling/consumption, score, clear/fail, pause/resume, saved best scores and campaign unlocking.
 - Render parts are combined by material into mesh assets to keep mobile renderer counts under control. Colliders are separate from visible meshes.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Structure
 
@@ -61,15 +52,11 @@ The first-open hook detects a missing `Assets/Scenes/Main.unity`, generates all 
 - `Assets/Scripts/Util`: pooling and runtime error display.
 - `Assets/Shaders`: stencil hole, interior depth and rim materials.
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Input system
 
 The generated project sets Active Input Handling to `Both` because the joystick's legacy input path and `StandaloneInputModule` need the old Input Manager, while a new-input-only configuration is also handled by `UIInputModuleSelector`/the conditional Input System path.
 
 If Unity asks to activate native input backends and restart, allow it, then re-open the project and rebuild the APK after setup is complete.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Known validation limits
 

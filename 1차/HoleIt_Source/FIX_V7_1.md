@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="FIX_V7_1.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&amp;view=doc&amp;file=1%EC%B0%A8%2FHoleIt_Source%2FFIX_V7_1.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="FIX_V7_1.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&amp;view=doc&amp;file=1%EC%B0%A8%2FHoleIt_Source%2FFIX_V7_1.md">웹에서 보기 ↗</a></p>
+<p><a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 # V7.1 FIX — 홀이 안 보이던 문제
@@ -17,14 +16,10 @@
    (첫 실행 자동 구성은 Main.unity 가 이미 있으면 건너뜁니다)
 2. Console 에 빨간 에러가 없는지 확인한 뒤 Play.
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 추가 수정 (컴파일 오류 CS0136)
 
 - `HoleItBuilder.Models.cs` 370 행: 감자 튀김 루프의 `width` → `fryWidth` (같은 switch 블록의 자동차 case 에서 `width` 를 이미 선언)
 - `HoleItBuilder.Models.cs` 552 행: 타워 창문 루프의 `col` → `winCol` (메서드 하단의 `BoxCollider col` 과 충돌)
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 런타임 수정 (Play 로그 기준)
 
@@ -36,8 +31,6 @@
   이제 크기(Tier/반지름)만 맞으면 무엇이든 먹히고, 미션 카운트는 미션 대상만 올라갑니다.
 - 반영하려면 `Assets/HoleIt` 폴더와 `Assets/Scenes/Main.unity` 를 지우고 다시 열거나 `HoleIt > 1. 프로젝트 전체 구성` 을 실행하세요.
   (에셋/ScriptableObject/메쉬가 이미 저장되어 있으면 새 값이 안 들어갑니다. 바나나처럼 NaN 으로 저장된 메쉬는 빌더가 자동으로 다시 만들지만, 나머지 값은 폴더를 지워야 확실합니다.)
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 물체 배치: 균일 격자 (LevelManager.Spawn)
 

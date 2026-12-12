@@ -1,14 +1,11 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="BUILD_REPORT.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&amp;view=doc&amp;file=1%EC%B0%A8%2FHoleIt_Source%2FBUILD_REPORT.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="BUILD_REPORT.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&amp;view=doc&amp;file=1%EC%B0%A8%2FHoleIt_Source%2FBUILD_REPORT.md">웹에서 보기 ↗</a></p>
+<p><a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 # BUILD REPORT — POCKET PIT / HoleIt_Source
 
 작성일: **2026-10-10**. 대상 파일: `HoleIt_Source_Completed.zip`.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 결론
 
@@ -17,8 +14,6 @@
 Unity 컴파일/실행/출시 빌드를 완료한 것은 아닙니다. 실제 제출 파일 안에는 Main 씬, 필수 프리팹/메시/레벨/메타, Packages, ProjectSettings, 생성 도구와 테스트 코드가 있습니다.
 
 Unity가 없는 환경에서 네이티브 텍스트 에셋을 작성했으므로 최초 Unity 임포트부터 확인이 필요합니다.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 1. 환경 및 원본
 
@@ -33,8 +28,6 @@ Unity가 없는 환경에서 네이티브 텍스트 에셋을 작성했으므로
 | **Unity 실행 사전검사** | bash 래퍼 실제 실행, exit 69 BLOCKED; Unity 프로세스 실행 안 됨 |
 
 원본 ZIP과 해시 목록을 Documentation에 보관했으며, 기존 원본 파일을 삭제하지 않았습니다. 변경 목록과 SHA-256 비교는 `Documentation/CHANGE_MANIFEST.json`에 기록합니다.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 2. 실제 포함한 구현
 
@@ -68,8 +61,6 @@ Main에는 메뉴, 30 레벨 선택, 3 미션 HUD, 8개 팝업 풀, 일시 정�
 
 실제 Editor 재실행 멱등 성은 미검증입니다.
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 3. 패키지와 설정
 
 기존 Input System 1.14.0 및 uGUI 2.0.0을 유지했습니다.
@@ -87,8 +78,6 @@ Android 대상 변경 후 재컴 파일을 먼저 마치고 다시 빌드하도�
 배치 래퍼는 처음부터 `-buildTarget Android`를 전달합니다.
 
 실제 설정 수용 및 빌드 도구 설치 상태는 Unity에서 확인해야 합니다.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 4. 실제 검증 결과
 
@@ -114,8 +103,6 @@ Android 대상 변경 후 재컴 파일을 먼저 마치고 다시 빌드하도�
 
 에디터용 검증 파일, NUnit XML, APK 또는 실제 게임 스크린샷을 만들어 놓은 것처럼 보고하지 않습니다. `STATIC_VALIDATION.json`에 나오는 PASS는 각 항목에 표시한 정적 범위의 PASS입니다.
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 5. 테스트 코드
 
 EditMode는 일반 테스트 10개와 점수 포화 테스트의 매개 변수 3 사례, PlayMode는 5개를 작성했습니다.
@@ -128,19 +115,15 @@ PlayerPrefs 사용 키를 백업/복구하도록 작성했습니다.
 
 프로젝트에 `Tools/unity.sh`와 `Tools/unity.ps1`을 포함했습니다. bash 래퍼의 환경 부재 사전검사를 실제 실행했고, PowerShell 실행은 미진행입니다. 이식된 오프라인 생성기의 전체 재생성은 기존 제출 에셋을 보존하기 위해 실행하지 않았습니다.
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 6. 주된 설계 가정
 
-**독자 타이틀은 POCKET PIT, 화면 문구는 영어, 기준 논리 화면은 1080×1920입니다.**
+독자 타이틀은 POCKET PIT, 화면 문구는 영어, 기준 논리 화면은 1080×1920입니다.
 
 처음에는 레벨 1만 해금하고, TOP 3는 레벨별 클리어 기록으로 정의했습니다. 1·2 레벨은 무제한, 부스 터는 8초, 벌칙은 2초/8점, 후반 성장 배율은 1.5입니다.
 
 저장 중간 이어하기는 범위에 넣지 않았습니다.
 
 고급 소용돌이 효과, 햅틱, 광고/결제/분석, 온라인 순위, 한국어 UI는 포함하지 않았습니다. 자료 생성의 독자성과 배포 권리/상표 검토 완료는 별개입니다.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 7. 남은 확인 사항
 

@@ -31,8 +31,6 @@
 
 <a id="reading-level-1"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 1 - Beginner
 
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
@@ -62,7 +60,6 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 실행 바이너리·캐시·실제 인증 자료·실제 운영 DB·실 거래 계좌 자료·원작 추출 표현 자산은 제외했습니다.
 
 각 ZIP의 모든 멤버 판단은 비공개 검토 명세에, 공개 대응 멤버는 아래 JSON에 있습니다.
-
 
 입력 — 기존 차수에서 개별 보존한 작업 소스와 문서
 
@@ -95,15 +92,12 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 
 [자료 폴더](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) · [직전 비교·자료 범위](SOURCE_MATERIALS.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -168,15 +162,12 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 
 [자료 폴더](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) · [직전 비교·자료 범위](SOURCE_MATERIALS.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -239,15 +230,12 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 
 [자료 폴더](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) · [직전 비교·자료 범위](SOURCE_MATERIALS.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -331,19 +319,14 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 
 <a id="reading-level-5"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) · [직전 비교·자료 범위](SOURCE_MATERIALS.md) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
 
-
 [프로젝트](../README.md) · [전체 차수](REVISION_INDEX.md) · [원본 자료](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4)
 
 <a name="-목적과-이-차수의-역할"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 목적과 이 차수의 역할
 
@@ -358,8 +341,6 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 <a name="features"></a>
 
 <a name="-핵심-기능과-보존-범위"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 핵심 기능과 보존 범위
 
@@ -383,10 +364,7 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 
 각 ZIP의 모든 멤버 판단은 비공개 검토 명세에, 공개 대응 멤버는 아래 JSON에 있습니다.
 
-
 <a name="-입력처리출력"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -400,8 +378,6 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 
 <a name="️-화면과-사용-흐름"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 화면과 사용 흐름
 
 1.
@@ -414,8 +390,6 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 
 <a name="-실제-자료-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실제 자료 구성
 
 | 경로 | 자료 종류 |
@@ -423,8 +397,6 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 | **[9차/](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4/9%EC%B0%A8)** | 하위 자료 폴더 |
 
 <a name="-주요-모듈과-코드-읽기"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 주요 모듈과 코드 읽기
 
@@ -444,8 +416,6 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 
 <a name="-설치-환경과-실행사용법"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 설치 환경과 실행·사용법
 
 **이 묶음은 서로 다른 시점의 작업 자료를 원래 경로로 보관합니다.**
@@ -458,8 +428,6 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 
 <a name="-처리-결과와-출력-읽기"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 처리 결과와 출력 읽기
 
 **원래 위치와 파일 크기·SHA-256으로 보존 대응을 확인합니다.**
@@ -467,8 +435,6 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 같은 이름의 파일도 시점과 경로가 다르면 다른 자료입니다.
 
 <a name="️-제약과-문제-해결"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 문제 해결
 
@@ -480,8 +446,6 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 자료와 전체 비교
 
@@ -513,4 +477,3 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 [프로젝트](../README.md) · [전체 차수](REVISION_INDEX.md) · [원본 자료](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4)
 
 </details>
-

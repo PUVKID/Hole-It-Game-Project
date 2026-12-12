@@ -1,21 +1,17 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="hole-it-project"></a>
-<h1 align="center" id="project-title">Hole It Project</h1>
-<p align="center">물체를 흡수할수록 커지는 게임의 조작과 성장 과정을 담았습니다.</p>
-<p align="center"><a href="README.md">한국어</a> &nbsp; · &nbsp; <a href="en/README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ky/mark-static.svg"><img src="assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Hole It Project</h1>
+<p>물체를 흡수할수록 커지는 게임의 조작과 성장 과정을 담았습니다.</p>
+<p><a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project">웹에서 보기 ↗</a></p>
+<p><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="️-hole-it-project"></a>
 
-
 물체를 흡수하며 성장하는 Unity 게임입니다.
 
 <!-- project-levels:start -->
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 읽는 수준 선택
 
@@ -30,7 +26,6 @@
 모든 안내는 같은 프로젝트와 전체 차수를 다룹니다. 기존 상세 본문은 아래에 계속 보존합니다.
 <!-- project-levels:end -->
 
-
 **기술 분류:** 게임 프로그래밍 › Unity 게임플레이 › 물리·흡수·성장·상태
 
 `Unity`
@@ -44,8 +39,6 @@
 <a name="implementation-details"></a>
 
 <a name="-두-구현-계열과-게임-상태"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 두 구현 계열과 게임 상태
 
@@ -78,13 +71,10 @@ Builder와 복구/캐시 도구는 자산을 바꿀 수 있으므로 일반 플�
 
 [각 차수의 코드·조건·관측·전체 비교](docs/REVISION_INDEX.md)
 
-
 <a name="overview"></a>
 
 <a name="latest-changes"></a>
 <a name="-최신차수에서-달라진-점"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 최신차수에서 달라진 점
 
@@ -111,14 +101,11 @@ Builder와 복구/캐시 도구는 자산을 바꿀 수 있으므로 일반 플�
 | **이전과 무엇이 다른가요?** | [차수별 해설과 근거](docs/VERSIONS.md) |
 | **어떻게 실행하나요?** | [준비 조건과 실행 제약](#quick-start) |
 
-
 <a name="preview"></a>
 
 <a name="input-processing-output"></a>
 
 <a name="-입력처리출력"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -128,14 +115,11 @@ Builder와 복구/캐시 도구는 자산을 바꿀 수 있으므로 일반 플�
 | **처리** | Unity 이동·충돌·흡수, 성장·레벨·로컬 보상 |
 | **출력** | 게임 화면·진행 상태·로컬 저장 |
 
-
 ---
 
 <a name="introduction"></a>
 
 <a name="-프로젝트-소개"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 프로젝트 소개
 
@@ -168,8 +152,6 @@ flowchart LR
 
 <a name="-저장소-구성"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 저장소 구성
 
 주요 코드 경로는 다음과 같습니다.
@@ -200,8 +182,6 @@ flowchart LR
 <a name="implementation"></a>
 
 <a name="-주요-기술과-차수-구분"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 주요 기술과 차수 구분
 
@@ -243,7 +223,6 @@ flowchart LR
 
 **구현 변화:** 모든 배치 물체의 강체·충돌체 유지, 실제 트리거 수집 이벤트, 지연 성장과 열린 원형 게이지, 전체 경계 상자를 이용한 시야 검사
 
-
 8차의 프레임당 활성화 25개는 전체 강체 수 제한이 아닙니다. 7차까지 남아 있던 강체 풀 384개 제한과 일부 원격 물체의 대체 낙하를 8차의 동작으로 설명하지 않습니다.
 
 초기 직교 카메라와 후기 원근 카메라, 1차 이동 속도 8과 7차 이후 기본 속도 2.6도 서로 다른 구현입니다.
@@ -268,8 +247,6 @@ flowchart LR
 
 <a name="-빠른-시작"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 빠른 시작
 
 1. `8차/Source/README.txt`와 사용할 차수의 구현을 먼저 확인합니다.
@@ -289,8 +266,6 @@ cd "8차/Source"
 <a name="data-settings"></a>
 
 <a name="-게임-데이터와-설정"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 게임 데이터와 설정
 
@@ -359,14 +334,11 @@ Android 성능과 일반 조이스틱 플레이는 별도로 평가합니다.
 
 **실제 동작과 준비 조건:** 원래 경로·로그·빌드 증거에 결합된 도구입니다. 집계된 과거 PASS는 현재 소스의 새 전체 시험 성공을 뜻하지 않습니다.
 
-
 [7차 검증 도구](7차/Verification/)는 원래 사건의 복구용 자료를 포함합니다. `fresh2abi` 도구 역시 임의 환경에 바로 적용하는 범용 복구 프로그램이 아닙니다. 이 저장소를 정리하는 동안 캐시 삭제·Gradle 복구·Unity 시험을 실행하지 않았습니다.
 
 <a name="troubleshooting"></a>
 
 <a name="️-문제-해결"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 문제 해결
 
@@ -390,8 +362,6 @@ Android 성능과 일반 조이스틱 플레이는 별도로 평가합니다.
 <!-- apps-revision-audit -->
 <a name="-모든-차수보관본과-전체-차이"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 모든 차수·보관본과 전체 차이
 
 **각 차수의 소스·설정·리소스·사용법·설계를 함께 보관합니다.**
@@ -411,12 +381,10 @@ Android 성능과 일반 조이스틱 플레이는 별도로 평가합니다.
 | **9차** | [자료 폴더](9%EC%B0%A8) | [상세 설명](docs/versions/9%EC%B0%A8.md)<br>[전체 비교·범위](docs/revision-audit/9%EC%B0%A8.md) |
 | **고유 작업 코드·문서** | [자료 폴더](%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) | [상세 설명](docs/SOURCE_MATERIALS.md)<br>[전체 비교·범위](docs/SOURCE_MATERIALS.md) |
 
-
 <a name="️-차수별-화면과-검증-이미지"></a>
 
 ### 차수별 화면과 검증 이미지
 
 [원문 이미지·차수별 출처·파일 해시](docs/IMAGE_MATERIALS.md)에서 화면과 합성 테스트 입력을 확인할 수 있습니다.
-
 
 [전체 차수와 자료](docs/REVISION_INDEX.md)

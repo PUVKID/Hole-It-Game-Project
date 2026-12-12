@@ -1,13 +1,9 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../../README.md"><img src="../../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="LEVEL_MATRIX.md">한국어</a> &nbsp; · &nbsp; <a href="../../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&amp;view=doc&amp;file=1%EC%B0%A8%2FHoleIt_Source%2FDocumentation%2FLEVEL_MATRIX.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="LEVEL_MATRIX.md">한국어</a> &nbsp;·&nbsp; <a href="../../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&amp;view=doc&amp;file=1%EC%B0%A8%2FHoleIt_Source%2FDocumentation%2FLEVEL_MATRIX.md">웹에서 보기 ↗</a></p>
+<p><a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1</a> &nbsp;·&nbsp; <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2</a> &nbsp;·&nbsp; <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3</a> &nbsp;·&nbsp; <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4</a> &nbsp;·&nbsp; <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 # 30 레벨 구성 표
-
-<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 
 **실제 제출 캠페인 레시피와 레벨 파일 기준입니다.**
 
@@ -16,7 +12,7 @@
 성장 경로를 검증한 순서는 시간 최적 경로가 아닙니다.
 
 | 레벨 | 내용 |
-| :---: | :--- |
+| ---: | :--- |
 | **1** | **테마** 디저트<br>**시간** 무제한<br>**격자** 7×7<br>**목표** DONUT 6<br>**오답 규칙** None<br>**저장 배치 수** 15<br>**성장 배율** 1.0<br>**데이터/성장 검사** PASS<br>**실제 완주** NOT RUN |
 | **2** | **테마** 디저트<br>**시간** 무제한<br>**격자** 8×7<br>**목표** COOKIE 8<br>**오답 규칙** None<br>**저장 배치 수** 15<br>**성장 배율** 1.0<br>**데이터/성장 검사** PASS<br>**실제 완주** NOT RUN |
 | **3** | **테마** 디저트<br>**시간** 60초<br>**격자** 9×7<br>**목표** CUPCAKE 6<br>**오답 규칙** None<br>**저장 배치 수** 14<br>**성장 배율** 1.0<br>**데이터/성장 검사** PASS<br>**실제 완주** NOT RUN |

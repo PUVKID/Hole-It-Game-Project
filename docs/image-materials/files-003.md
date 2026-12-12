@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 3
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [8fe8e1be01e8_05-city.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/8fe8e1be01e8_05-city.png)
 
@@ -611,4 +607,3 @@
 **원본 차수·경로:** `9차/work/reference-previews/01-home.png`
 
 **크기·SHA256:** 540×960 · 48,377 B<br>`ecec58652f5da73cb5cd4826d32fe65bbb18120517af54b3a18aebd277df45cd`
-

@@ -2,15 +2,11 @@
 
 # 화면·이미지 자료 4
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
-
 <div align="center">
 
 [전체 목차](../IMAGE_MATERIALS.md)
 
 </div>
-
 
 **원문 이미지:** [323ca986e494_02-first-level.png](../../%EC%9E%90%EB%A3%8C/%ED%99%94%EB%A9%B4%EA%B3%BC%EA%B2%80%EC%A6%9D/323ca986e494_02-first-level.png)
 
@@ -497,4 +493,3 @@
 **원본 차수·경로:** `9차/work/soft-previews/06-levels.png`
 
 **크기·SHA256:** 540×960 · 106,341 B<br>`7f4923f6f84e14e6e474f20a554baf5ae58030383f19b79311f852f687faa9f4`
-

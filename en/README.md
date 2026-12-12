@@ -1,24 +1,18 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="../assets/ky/mark.svg" alt="" width="54"/></p>
-
-<h1 align="center" id="project-title">Hole It Project</h1>
-<p align="center">Explore controls and growth in an object-absorption game.</p>
-<p align="center"><a href="../README.md">한국어</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Hole-It-Game-Project"><strong>Open explorer ↗</strong></a></p>
-<p align="center"><a href="docs/levels/level1.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/levels/level2.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/levels/level3.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/levels/level4.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/levels/level5.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Hole It Project</h1>
+<p>Explore controls and growth in an object-absorption game.</p>
+<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Hole-It-Game-Project">Open explorer ↗</a></p>
+<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="️-hole-it-project"></a>
 <a id="hole-it-project"></a>
 
-
-
 A Unity game in which you grow by absorbing objects.
 
 <!-- project-levels:start -->
 <a id="읽는-수준-선택"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Choose a reading level
 
@@ -46,8 +40,6 @@ Every guide covers the same project and all revisions. The existing detailed bod
 <a name="implementation-details"></a>
 <a name="-두-구현-계열과-게임-상태"></a>
 <a id="두-구현-계열과-게임-상태"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Two implementation families and game states
 
@@ -87,8 +79,6 @@ The independent guides below connect each revision's catalog, physics, and stora
 <a name="-최신차수에서-달라진-점"></a>
 <a id="최신차수에서-달라진-점"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## What changed in the latest revision
 
 **Revision 8 · latest preserved Reference implementation** — actual collection triggers, delayed growth, and an open circular gauge
@@ -120,8 +110,6 @@ Documents game implementations and changes across revisions 1–8.
 <a name="-입력처리출력"></a>
 <a id="입력처리출력"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Input, processing, and output
 
 | Stage | What this project covers |
@@ -135,8 +123,6 @@ Documents game implementations and changes across revisions 1–8.
 <a name="introduction"></a>
 <a name="-프로젝트-소개"></a>
 <a id="프로젝트-소개"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Project introduction
 
@@ -169,8 +155,6 @@ flowchart LR
 <a name="-저장소-구성"></a>
 <a id="저장소-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Repository structure
 
 The main code paths are as follows.
@@ -201,8 +185,6 @@ The main code paths are as follows.
 <a name="implementation"></a>
 <a name="-주요-기술과-차수-구분"></a>
 <a id="주요-기술과-차수-구분"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Main technologies and revision distinctions
 
@@ -272,8 +254,6 @@ Some implementation comments record referenced original data and RVAs. The Andro
 <a name="-빠른-시작"></a>
 <a id="빠른-시작"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Quick start
 
 1. First check `8차/Source/README.txt` and the implementation of the revision you will use.
@@ -295,8 +275,6 @@ The script also checks the APK size condition for the original package including
 <a name="data-settings"></a>
 <a name="-게임-데이터와-설정"></a>
 <a id="게임-데이터와-설정"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Game data and settings
 
@@ -377,8 +355,6 @@ Android performance and normal joystick play are evaluated separately.
 <a name="️-문제-해결"></a>
 <a id="문제-해결"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Troubleshooting
 
 | Symptom | What to check |
@@ -402,11 +378,9 @@ Creating play through movement, absorption, and growth.
 <a name="-모든-차수보관본과-전체-차이"></a>
 <a id="모든-차수보관본과-전체-차이"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## All revisions, archives, and full differences
 
-**Source, settings, resources, usage instructions, and design are preserved together for every revision.**
+Source, settings, resources, usage instructions, and design are preserved together for every revision.
 
 Each description distinguishes partial materials from actual product versions.
 

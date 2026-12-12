@@ -1,12 +1,9 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="MODEL_REFRESH_V7.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&amp;view=doc&amp;file=1%EC%B0%A8%2FHoleIt_Source%2FMODEL_REFRESH_V7.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="MODEL_REFRESH_V7.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&amp;view=doc&amp;file=1%EC%B0%A8%2FHoleIt_Source%2FMODEL_REFRESH_V7.md">웹에서 보기 ↗</a></p>
+<p><a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 # HoleIt — Model & Campaign Refresh V7
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Direction
 
@@ -15,8 +12,6 @@ This refresh moves the project away from placeholder-looking primitive piles tow
 The commercial game's proprietary meshes, textures, source code, level files, branding, and animation assets are not copied.
 
 The project recreates the public game-loop ideas with original models and data.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## New model work
 
@@ -38,8 +33,6 @@ The builder merges visible parts by material to reduce draw calls.
 
 Colliders remain separate from render meshes so swallowed-object detection is still handled by the existing `EdibleObject`, `HoleSwallow`, and `HoleConsume` code.
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Campaign
 
 The campaign expands from 10 to **20 hand-designed level definitions** with fixed seeds, varied object groups, mission combinations, progression tiers and optional time-boost pickups.
@@ -54,8 +47,6 @@ Core loop preserved / strengthened:
 - **sequential attraction/falling/consumption sequence**
 - **timer and optional time boosts**
 - **mission progress, score, clear/fail, pause and saved progression**
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## First open
 
@@ -72,12 +63,10 @@ If `Assets/Scenes/Main.unity` is missing, the first-open editor bootstrap invoke
 5. To regenerate intentionally, back up any edits first, then select `HoleIt > 1. 프로젝트 전체 구성`.
 6. Build Android using `HoleIt > 2. Android APK 빌드`.
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Validation status
 
-**This packaging environment does not have Unity Editor available.**
+This packaging environment does not have Unity Editor available.
 
 Structural/static checks were performed on the source tree, package manifest, shape coverage, object keys, level references, brace balance, and archive contents.
 
-**Unity compilation, first-open scene generation, Play Mode, and the final APK have not been executed here and still require confirmation in Unity 6000.3.6f1.**
+Unity compilation, first-open scene generation, Play Mode, and the final APK have not been executed here and still require confirmation in Unity 6000.3.6f1.

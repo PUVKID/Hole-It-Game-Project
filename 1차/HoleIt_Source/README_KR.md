@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="README_KR.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&amp;view=doc&amp;file=1%EC%B0%A8%2FHoleIt_Source%2FREADME_KR.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="README_KR.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&amp;view=doc&amp;file=1%EC%B0%A8%2FHoleIt_Source%2FREADME_KR.md">웹에서 보기 ↗</a></p>
+<p><a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4</a> &nbsp;·&nbsp; <a href="../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 # POCKET PIT — HoleIt_Source 인계 프로젝트
@@ -27,8 +26,6 @@
 
 게임 내 독자 타이틀은 **POCKET PIT**, 프로젝트 및 Editor 메뉴 이름은 기존 **HoleIt**을 유지했습니다.
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 먼저 확인할 검증 범위
 
 이 인계본은 구현 파일 작성 및 오프라인 정적 검증을 마친 상태입니다.
@@ -42,8 +39,6 @@
 파일·참조·메시 버 퍼 검사를 통과한 것과 Unity가 성공적으로 임포트/실행한 것은 다릅니다.
 
 자세한 결과는 `BUILD_REPORT.md`, `Documentation/STATIC_VALIDATION.json`, `Documentation/KNOWN_LIMITATIONS.md`에 있습니다.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 1. 열기 및 첫 실행
 
@@ -61,8 +56,6 @@ Main 씬이 없을 때 기존 첫 실행 설정 흐름이 프로젝트 구성을
 Main이 있으면 자동으로 덮어 쓰지 않습니다.  
 `HoleIt > 1. 프로젝트 전체 구성`은 필요할 때 수동 실행하며, 기존 씬을 백업하고 재구성합니다.  
 이 Editor 경로 역시 실제 실행 검증은 필요합니다.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 2. 게임 구성
 
@@ -94,10 +87,7 @@ Main이 있으면 자동으로 덮어 쓰지 않습니다.
 
 **포함한 내용:** 레벨 해금, 완료 상태, 레벨별 TOP 3 점수, 조작 모드, 음량/음소거
 
-
 일부 제공 모델은 편집용 카탈로그에 포함되지만 기본 캠페인의 목표에는 사용되지 않습니다. 모든 51 종이 각 레벨에 배치되는 것은 아닙니다.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 3. 조작과 UI
 
@@ -122,8 +112,6 @@ UI 위에서 시작한 입력은 게임 이동으로 전달하지 않으며, 멀
 
 Safe Area와 Canvas Scaler를 사용하며 짧은 화면에서는 전체 논리 레이아웃을 축소합니다.  
 5가지 화면/인셋 조합의 수 식 검사를 수행했으나 실제 기기 UI와 터치는 별도 확인해야 합니다.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 4. Tier·흡수·보상 규칙
 
@@ -160,15 +148,12 @@ Safe Area와 Canvas Scaler를 사용하며 짧은 화면에서는 전체 논리 
 
 **동작:** 현재 미완료 미션에 기여하지 않는 물체를 흡수하지 않습니다. 이미 예약된 물체도 목표 수량에 포함해 초과 예약을 막습니다.
 
-
 기존 enum 직렬화 호환성을 위해 내부 숫자는 None=0, Blocked=1, Penalty=2입니다.  
 문서의 표시 순서로 숫자를 추정하지 말고 Inspector의 이름으로 편집합니다.
 
 시간 부스터는 기본 **8초**를 추가합니다.  
 시간 제한이 없는 1·2 레벨에서는 일반 점수/성장만 반영하며 타이머를 시작하지 않습니다.  
 10초 이하 경고는 상태 전환 시 관리합니다.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 5. 주요 데이터 편집
 
@@ -196,7 +181,6 @@ Safe Area와 Canvas Scaler를 사용하며 짧은 화면에서는 전체 논리 
 
 **용도:** 누락 레벨을 재구성할 때 사용할 기본 30 레벨 레시피
 
-
 `LevelData.timeLimit=0`은 무제한입니다.  
 `missions`에는 `ExactObject`, `ObjectCategory`, `Color`, `Tier`, `TimeBooster` 조건을 설정할 수 있습니다.
 
@@ -218,8 +202,6 @@ Tier, 수량, 반지름, 맵 크기 또는 미션을 수정한 뒤에는 반드�
 특히 `Blocked`에서는 낮은 Tier 목표를 통해 높은 Tier 목표까지 성장할 수 있어야 합니다.  
 목표 수량만 충분하다고 완료 가능성이 보장되지 않습니다.
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 6. 저장 정책
 
 새 저장에서는 레벨 1부터 시작하며 클리어 시 다음 레벨을 해 금합니다.  
@@ -233,8 +215,6 @@ TOP 3는 **각 레벨의 클리어 점수**를 내림차순으로 저장합니�
 테스트는 사용한 키를 백업/복구하는 코드로 작성했고 `PlayerPrefs.DeleteAll()`로 사용자의 전체 저장을 초기화하지 않습니다.
 
 테스트 실행 자체는 이번 환경에서 하지 못했습니다.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 7. Editor 도구와 재구성 범위
 
@@ -264,8 +244,6 @@ Python은 정상적인 Unity 실행에 필요하지 않습니다.
 **복구 한계:** Main만 누락된 경우를 위한 Editor 자동 설정 경로와, 모든 데이터를 삭제한 뒤 완전한 원형을 복원하는 작업은 다릅니다.  
 6개 ThemeData까지 삭제했다면 원본 ZIP에서 복원하거나 보호된 오프라인 캠페인 생성기를 사용해야 합니다.  
 완성 UI 프리팹도 제출 본을 보존하는 것이 기본입니다.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 8. 검증 실행
 
@@ -314,8 +292,6 @@ PowerShell 래퍼는 작성만 했고 이 환경에서 실행하지 않았습니
 
 배치 PlayMode/에셋 재생성에는 환경에 따라 그래픽 표시 장치가 필요할 수 있습니다.
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 9. Android APK
 
 제출 본에 APK는 없습니다.  
@@ -338,8 +314,6 @@ Editor의 활성 빌드 대상이 Android가 아니면 전환 후 재컴 파일�
 빌드가 실제 성공하면 기본 출력 경로는 `Builds/Android/HoleIt.apk`입니다.  
 Editor 메뉴는 모듈, 씬, 패키지명, 화면 방향, IL2CPP/ARM64 및 빌드 결과와 파일 존재 여부를 검사하도록 작성했습니다.  
 모듈·라이선스·도구가 없으면 실패 원인을 보고하고 APK 성공을 표시하지 않습니다.
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 10. 파일 구조와 유지보수
 
