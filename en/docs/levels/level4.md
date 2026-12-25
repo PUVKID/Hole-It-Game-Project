@@ -8,9 +8,16 @@
 
 # Hole It · Level 4 — Advanced
 
-Trace collision events, object removal and growth updates.
+## Separate the two implementations
 
-Verify that restarting a scene resets each state.
+| Area | Where to look |
+| --- | --- |
+| Product state and mission flow | GameManager, MissionManager and LevelManager in the applicable product revision. |
+| Reference collection | Compare the revision 7 bounds-overlap latch with ReferencePhysicsTrigger in revision 8. |
+| Reference growth and presentation | ReferenceGrowthProgress tracks the target and applied values, and ReferenceGrowthRing draws the open indicator. |
+| Product reward ownership | In revision 9, SessionId and TryClaimReward help prevent duplicate rewards from pooled objects belonging to an earlier session. |
+
+Trace input, physics, mission progress and presentation separately. Revision 8 schedules up to 25 activations per frame and delays growth by 0.3 seconds. The activation setting describes staged work, and the delay describes when growth is applied.
 
 [Full project guide](../../README.md) · [Korean level 4](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)
 

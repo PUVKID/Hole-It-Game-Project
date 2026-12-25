@@ -8,9 +8,16 @@
 
 # Hole It · Level 2 — Explorer
 
-An object's size and position affect whether it can fall into the hole.
+## Follow input, collection and growth
 
-Growth changes what the player can collect next.
+| Stage | What happens |
+| --- | --- |
+| Input | The movement control drives the hole. The first-input timer is specific to the documented revision 7 Reference behavior. |
+| Collection | Eligible objects enter the collection area. Revision 8 reports trigger entry and exit, while revision 7 uses a bounds-overlap latch. |
+| Growth | Collection contributes to growth. Revision 8 separates progress from applied growth and shows the difference in an open ring. |
+| End of play | In the product implementation, completing the goal advances to the clear state. A timed run can fail when time runs out. |
+
+The early product scripts use GameManager and separate managers for mission and level state. The later Reference implementation splits gameplay responsibilities across ReferenceGame partial classes. Revision 9 preserves product scripts as a separate record.
 
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)
 

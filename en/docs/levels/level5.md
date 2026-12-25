@@ -8,9 +8,15 @@
 
 # Hole It · Level 5 — Expert
 
-Test overlapping colliders and rapid pickups at different frame rates.
+## Interpret the revision evidence
 
-Look for duplicate scoring and inconsistent growth.
+| Source observation | Supported conclusion |
+| --- | --- |
+| Revision 7 collection and timer settings | Define checks for the first-input timer, camera change and bounds-based collection in the matching scene. |
+| Revision 8 trigger and growth settings | Document entry/exit events, staged work and deferred growth. They do not report an FPS measurement or a total rigidbody limit. |
+| Revision 9 eight-script archive | Supports source review of state, missions, pause and duplicate reward handling. It omits the assembled Unity project. |
+
+For targeted runtime verification, exercise overlapping colliders and rapid pickups in the matching build. Record duplicate scoring, growth and mission progress, then test pause or loss of focus and a fresh session. Treat these as test instructions. The archived source and comparison records determine which conclusions can be made about each revision.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
 

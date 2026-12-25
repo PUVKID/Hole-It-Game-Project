@@ -8,9 +8,19 @@
 
 # Hole It · Level 1 — Beginner
 
-**Move the hole over small objects.**
+## Play a round
 
-As it grows, larger objects become reachable.
+Move the hole toward small objects first. Collecting eligible objects fills the growth meter so the hole can reach larger objects. Follow the mission targets and watch the timer where the matching build uses one.
+
+The controls and timing changed across revisions. Revision 4 documents the persistent joystick, while revision 7 starts the timer on the first input. Revision 8 shows growth in an open ring after a short delay.
+
+| On screen | What to watch |
+| --- | --- |
+| Mission progress | Whether the objects you collect count toward a target. |
+| Growth indicator | When the hole is ready to reach larger objects. |
+| Timer | Whether the round is running and how much time remains. |
+
+The revision 9 archive contains eight C# scripts for review. Use the matching playable build or Unity project if you want to try a round.
 
 [Full project guide](../../README.md) · [Korean level 1](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)
 
