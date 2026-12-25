@@ -1,33 +1,15 @@
-<!-- user-levels:start -->
-<details>
-<summary><strong>읽기 수준 선택</strong></summary>
-
-| 레벨 | 읽는 목적 |
-| :---: | :--- |
-| **[LEVEL 1 - Beginner](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)** | 목적과 입력·출력을 쉬운 말로 이해하기 |
-| **[LEVEL 2 - Explorer](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)** | 주요 기능과 전체 처리 흐름 살펴보기 |
-| **[LEVEL 3 - Practitioner](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)** | 설정·실행 순서와 결과 확인하기 |
-| **[LEVEL 4 - Advanced](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)** | 구현 선택과 조건·한계 비교하기 |
-| **[LEVEL 5 - Expert](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)** | 세부 근거와 재현 조건 검토하기 |
-
-</details>
-<!-- user-levels:end -->
 <a name="-6차-독립-안내"></a>
-
-## 6차 독립 안 내
-
-<!-- portfolio-doc-nav:start -->
-
-[프로젝트 개요](../README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&view=doc&file=6%EC%B0%A8%2FREADME.md)
-
-[English overview](../en/README.md) · [LEVEL 1](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [LEVEL 2](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) · [LEVEL 3](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) · [LEVEL 4](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) · [LEVEL 5](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
-
-<!-- portfolio-doc-nav:end -->
-
-[목적·기능·환경·사용법·결과·전체 비교 →](../docs/versions/6%EC%B0%A8.md)
-
 <a name="-6차-독립-안내-1"></a>
 
-## 6차 독립 안 내
+# 6차 · TMP·챌린지·도감과 31일 출석
 
-[목적·기능·환경·사용법·결과·전체 비교 →](../docs/versions/6%EC%B0%A8.md)
+[프로젝트 개요](../README.md) · [전체 차수](../docs/VERSIONS.md) · [English · revision 6](../en/docs/revisions/revision-6.md)
+
+글꼴·스타일과 챌린지·도감·출석 보상을 게임 상태에 연결한 자료입니다.
+
+| 읽기 | 이동 |
+| --- | --- |
+| **이 차수의 기능과 검증** | [상세 설명](../docs/versions/6%EC%B0%A8.md) |
+| **읽기 수준** | [1 입문](../docs/versions/6%EC%B0%A8.md#user-content-reading-level-1) · [2 초급](../docs/versions/6%EC%B0%A8.md#user-content-reading-level-2) · [3 중급](../docs/versions/6%EC%B0%A8.md#user-content-reading-level-3) · [4 고급](../docs/versions/6%EC%B0%A8.md#user-content-reading-level-4) · [5 전문가](../docs/versions/6%EC%B0%A8.md#user-content-reading-level-5) |
+
+[포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=Hole-It-Game-Project&view=doc&file=6%EC%B0%A8%2FREADME.md)

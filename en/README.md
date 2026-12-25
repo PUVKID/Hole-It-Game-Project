@@ -398,15 +398,15 @@ Each description distinguishes partial materials from actual product versions.
 
 | Revision/material | Material folder/original | Detailed description · preceding comparison and scope |
 | :--- | :--- | :--- |
-| **Revision 1** | [Material folder (Korean source)](../1%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/1%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/1%EC%B0%A8.md) |
-| **Revision 2** | [Material folder (Korean source)](../2%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/2%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/2%EC%B0%A8.md) |
-| **Revision 3** | [Material folder (Korean source)](../3%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/3%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/3%EC%B0%A8.md) |
-| **Revision 4** | [Material folder (Korean source)](../4%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/4%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/4%EC%B0%A8.md) |
-| **Revision 5** | [Material folder (Korean source)](../5%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/5%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/5%EC%B0%A8.md) |
-| **Revision 6** | [Material folder (Korean source)](../6%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/6%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/6%EC%B0%A8.md) |
-| **Revision 7** | [Material folder (Korean source)](../7%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/7%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/7%EC%B0%A8.md) |
-| **Revision 8** | [Material folder (Korean source)](../8%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/8%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/8%EC%B0%A8.md) |
-| **Revision 9** | [Material folder (Korean source)](../9%EC%B0%A8) | [Detailed description (Korean source)](../docs/versions/9%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/9%EC%B0%A8.md) |
+| **Revision 1** | [Material folder (Korean source)](../1%EC%B0%A8) | [English guide](docs/revisions/revision-1.md) · [Detailed Korean record](../docs/versions/1%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/1%EC%B0%A8.md) |
+| **Revision 2** | [Material folder (Korean source)](../2%EC%B0%A8) | [English guide](docs/revisions/revision-2.md) · [Detailed Korean record](../docs/versions/2%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/2%EC%B0%A8.md) |
+| **Revision 3** | [Material folder (Korean source)](../3%EC%B0%A8) | [English guide](docs/revisions/revision-3.md) · [Detailed Korean record](../docs/versions/3%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/3%EC%B0%A8.md) |
+| **Revision 4** | [Material folder (Korean source)](../4%EC%B0%A8) | [English guide](docs/revisions/revision-4.md) · [Detailed Korean record](../docs/versions/4%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/4%EC%B0%A8.md) |
+| **Revision 5** | [Material folder (Korean source)](../5%EC%B0%A8) | [English guide](docs/revisions/revision-5.md) · [Detailed Korean record](../docs/versions/5%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/5%EC%B0%A8.md) |
+| **Revision 6** | [Material folder (Korean source)](../6%EC%B0%A8) | [English guide](docs/revisions/revision-6.md) · [Detailed Korean record](../docs/versions/6%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/6%EC%B0%A8.md) |
+| **Revision 7** | [Material folder (Korean source)](../7%EC%B0%A8) | [English guide](docs/revisions/revision-7.md) · [Detailed Korean record](../docs/versions/7%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/7%EC%B0%A8.md) |
+| **Revision 8** | [Material folder (Korean source)](../8%EC%B0%A8) | [English guide](docs/revisions/revision-8.md) · [Detailed Korean record](../docs/versions/8%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/8%EC%B0%A8.md) |
+| **Revision 9** | [Material folder (Korean source)](../9%EC%B0%A8) | [English guide](docs/revisions/revision-9.md) · [Detailed Korean record](../docs/versions/9%EC%B0%A8.md)<br>[Full comparison and scope (Korean source)](../docs/revision-audit/9%EC%B0%A8.md) |
 | **Unique working code and documents** | [Material folder (Korean source)](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) | [Detailed description (Korean source)](../docs/SOURCE_MATERIALS.md)<br>[Full comparison and scope (Korean source)](../docs/SOURCE_MATERIALS.md) |
 
 <a name="️-차수별-화면과-검증-이미지"></a>
