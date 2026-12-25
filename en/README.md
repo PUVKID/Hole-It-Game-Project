@@ -89,16 +89,18 @@ The independent guides below connect each revision's catalog, physics, and stora
 <a name="-최신차수에서-달라진-점"></a>
 <a id="최신차수에서-달라진-점"></a>
 
-## What changed in the latest revision
+<a id="what-changed-in-the-latest-revision"></a>
 
-**Revision 8 · latest preserved Reference implementation** — actual collection triggers, delayed growth, and an open circular gauge
+## Revision 8 implementation and revision 9 archive
 
-The separate [revision 9 materials (Korean source)](../docs/versions/9차.md) are a partial archive of 8 product scripts. They are not presented as a complete subsequent Unity project.
+**Revision 8 · preserved Reference implementation** — actual collection triggers, delayed growth, and an open circular gauge
+
+The separate [revision 9 materials (Korean source)](../docs/versions/9차.md) contain a partial archive of eight product scripts.
 
 - Retains the rigidbodies and colliders of all placed objects and forwards ReferencePhysicsTrigger entry/exit events. Activation proceeds at 25 objects per frame; this value does not limit the total number of rigidbodies.
 - ReferenceGrowthProgress distinguishes target and applied growth stages and applies growth after 0.3 seconds; ReferenceGrowthRing draws an open circular gauge. Retaining rigidbody rendering after collection, updating physics after victory, and checking visibility using full bounds differ from revision 7.
 
-[Latest materials in detail (Korean source)](../docs/versions/8%EC%B0%A8.md) · [Semantic comparison of all revisions (Korean source)](../docs/VERSIONS.md)
+[Revision 8 Reference details (Korean)](../docs/versions/8%EC%B0%A8.md) · [Semantic comparison of all revisions (Korean source)](../docs/VERSIONS.md)
 
 <a name="-차수-바로가기"></a>
 <a id="차수-바로가기"></a>
@@ -111,7 +113,7 @@ Documents game implementations and changes across revisions 1–8.
 
 | Interest | Shortcut |
 | :--- | :--- |
-| **Read the code first** | [Latest original folder (Korean source)](../8%EC%B0%A8/) |
+| **Read the code first** | [Revision 8 Reference source folder](../8%EC%B0%A8/) |
 | **What changed from before?** | [Revision explanations and evidence (Korean source)](../docs/VERSIONS.md) |
 | **How do I run it?** | [Prerequisites and execution constraints](#quick-start) |
 
@@ -138,7 +140,7 @@ Documents game implementations and changes across revisions 1–8.
 
 This project records the development of a game where you move a hole, absorb objects, and grow.
 
-It contains multiple revisions of game code, from the early `GameManager` and mission structure to later `ReferenceGame` implementations. The latest public code package divides game state, levels, physics, and presentation into partial classes and manages profile and attendance data in separate classes.
+It contains multiple revisions of game code, from the early `GameManager` and mission structure to later `ReferenceGame` implementations. The revision 8 Reference implementation divides game state, levels, physics, and presentation into partial classes and manages profile and attendance data in separate classes.
 
 | Feature | Implementation |
 | :--- | :--- |
