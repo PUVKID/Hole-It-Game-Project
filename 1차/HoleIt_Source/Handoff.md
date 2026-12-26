@@ -21,9 +21,7 @@ Please treat successful local Unity compilation/scene generation as the final va
 
 1. Extract to an ASCII-only path, e.g. `C:\UnityProjects\HoleIt_Source`.
 2. In Unity Hub, add/open the `HoleIt_Source` folder itself. That folder should directly contain `Assets`, `Packages`, and `ProjectSettings`.
-3.
-
-Wait for package resolution and script compilation.
+3. Wait for package resolution and script compilation.
 
 The first-open hook detects a missing `Assets/Scenes/Main.unity`, generates all materials, meshes, prefabs, ScriptableObjects, effects, UI and the Main scene, then opens it automatically.
 4. If setup prints an exception, open `Window > General > Console` and fix the first red error before pressing Play. Do not press Play on an empty scene.

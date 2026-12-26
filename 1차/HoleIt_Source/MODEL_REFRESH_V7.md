@@ -52,9 +52,7 @@ Core loop preserved / strengthened:
 
 1. Extract to an ASCII-only path such as `C:\UnityProjects\HoleIt_Source`.
 2. Open the folder containing `Assets`, `Packages`, and `ProjectSettings` in Unity Hub (Unity `6000.3.6f1`).
-3.
-
-Wait for Package Manager and script compilation to finish.
+3. Wait for Package Manager and script compilation to finish.
 
 If `Assets/Scenes/Main.unity` is missing, the first-open editor bootstrap invokes the builder and opens the generated scene automatically.
 4. If automatic setup fails, use the first red Console error as the actual source of truth; don't press Play on an empty scene.
