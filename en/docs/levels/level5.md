@@ -16,7 +16,7 @@
 | Revision 8 trigger and growth settings | Document entry/exit events, staged work and deferred growth. They do not report an FPS measurement or a total rigidbody limit. |
 | Revision 9 eight-script archive | Supports source review of state, missions, pause and duplicate reward handling. It omits the assembled Unity project. |
 
-For targeted runtime verification, exercise overlapping colliders and rapid pickups in the matching build. Record duplicate scoring, growth and mission progress, then test pause or loss of focus and a fresh session. Treat these as test instructions. The archived source and comparison records determine which conclusions can be made about each revision.
+For targeted runtime verification, exercise overlapping colliders and rapid pickups in the matching build. Record duplicate scoring, growth and mission progress, then test pause or loss of focus and a fresh session. Treat these as test instructions. The archived source and comparison records determine which conclusions can be made about each revision. In revision 9, the countdown begins when Ready changes to Playing. A zero time limit or enabled Family mode makes the level untimed and removes the remaining-time bonus. In a timed level, if a wrong-target penalty reduces the remaining time to zero, the handler ends the level before registering that pickup with the mission.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
 

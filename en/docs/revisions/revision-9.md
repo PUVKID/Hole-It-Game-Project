@@ -36,7 +36,7 @@ Read the scripts as source and identify the external references before attemptin
 
 ## LEVEL 4 · Advanced
 
-SessionId and TryClaimReward guard against repeat rewards from pooled objects belonging to an earlier session. Family mode or a zero time limit selects untimed play.
+SessionId and TryClaimReward guard against repeat rewards from pooled objects belonging to an earlier session. In revision 9, the countdown begins when Ready changes to Playing. A zero time limit or enabled Family mode makes the level untimed and removes the remaining-time bonus. In a timed level, if a wrong-target penalty reduces the remaining time to zero, the handler ends the level before registering that pickup with the mission.
 
 [Same level in Korean](../../../docs/versions/9%EC%B0%A8.md#user-content-reading-level-4)
 
