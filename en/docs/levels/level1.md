@@ -12,7 +12,7 @@
 
 Move the hole toward small objects first. Collecting eligible objects fills the growth meter so the hole can reach larger objects. Follow the mission targets and watch the timer where the matching build uses one.
 
-The controls and timing changed across revisions. Revision 4 documents the persistent joystick, while revision 7 starts the timer on the first input. Revision 8 shows growth in an open ring after a short delay.
+The controls and timing changed across revisions. Revision 4 documents the persistent joystick, while revision 7 starts the timer on the first input. Revision 8 shows growth in an open ring after a short delay. At the start of a revision 9 level, a zero time limit or the Relaxed setting in Family mode makes that round untimed, with no remaining-time bonus. A timed round counts down only after Ready changes to Playing.
 
 | On screen | What to watch |
 | --- | --- |

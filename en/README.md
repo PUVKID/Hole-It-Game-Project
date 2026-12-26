@@ -64,7 +64,7 @@ The preserved revision 8 Reference implementation and the 8 product scripts in r
 The product GameManager state flow is as follows.
 
 - **Startup**: after checking required references and the growth table, transitions through Loading → Title → Ready → Playing.
-- **Collection and ending**: applies the consumed object's score, growth, and mission effects. Completing the goal leads through Clearing → LevelClear. Running out of time in a timed level leads to Failed. In revision 9, the countdown begins when Ready changes to Playing. A zero time limit or enabled Family mode makes the level untimed and removes the remaining-time bonus.
+- **Collection and ending**: applies the consumed object's score, growth, and mission effects. Completing the goal leads through Clearing → LevelClear. Running out of time in a timed level leads to Failed. At the start of a revision 9 level, a zero time limit or the Relaxed setting in Family mode makes that round untimed, with no remaining-time bonus. A timed round counts down only after Ready changes to Playing. In the revision 9 product scripts, application pause or focus loss pauses an active round, sets the time scale to 0, and disables input. Neither returning to the app nor regaining focus resumes that round automatically. Resume restores the time scale to 1 and re-enables input.
 - **Rewards**: SessionId and reward-ownership checks block duplicate grants by pooled objects from previous sessions.
 - **Pause**: Pause sets the time scale to 0 and stops input; Resume restores a scale of 1 and returns to Playing. Losing focus also pauses the game.
 

@@ -36,7 +36,7 @@ Read the scripts as source and identify the external references before attemptin
 
 ## LEVEL 4 · Advanced
 
-SessionId and TryClaimReward guard against repeat rewards from pooled objects belonging to an earlier session. In revision 9, the countdown begins when Ready changes to Playing. A zero time limit or enabled Family mode makes the level untimed and removes the remaining-time bonus. In a timed level, if a wrong-target penalty reduces the remaining time to zero, the handler ends the level before registering that pickup with the mission.
+SessionId and TryClaimReward guard against repeat rewards from pooled objects belonging to an earlier session. At the start of a revision 9 level, a zero time limit or the Relaxed setting in Family mode makes that round untimed, with no remaining-time bonus. A timed round counts down only after Ready changes to Playing. The pickup handler updates score and growth first. If a wrong-target penalty exhausts the remaining time in a timed round, it ends the round and skips mission registration for that pickup.
 
 [Same level in Korean](../../../docs/versions/9%EC%B0%A8.md#user-content-reading-level-4)
 
@@ -44,7 +44,7 @@ SessionId and TryClaimReward guard against repeat rewards from pooled objects be
 
 ## LEVEL 5 · Expert
 
-Trace reward ownership, pause and loss-of-focus handling in the archived scripts. Revision 8 is the separate Reference implementation; revision 9 provides a partial code record.
+In the revision 9 product scripts, application pause or focus loss pauses an active round, sets the time scale to 0, and disables input. Neither returning to the app nor regaining focus resumes that round automatically. Resume restores the time scale to 1 and re-enables input. Revision 8 is the separate Reference implementation; revision 9 provides a partial code record.
 
 [Same level in Korean](../../../docs/versions/9%EC%B0%A8.md#user-content-reading-level-5)
 

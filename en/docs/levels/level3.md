@@ -13,7 +13,7 @@
 1. Identify the revision and whether the scene uses the product implementation or the Reference implementation. Use its original project, dependencies and assets.
 2. Start a new round. Observe the timer before the first input if testing revision 7, then move toward an object the current hole can collect.
 3. Check the mission counter and growth indicator after collection. For revision 8, observe the entry and exit trigger, then the delayed application of growth.
-4. In a matching product scene, pause and resume, then check whether a cleared round or timed failure shows the expected state.
+4. In a matching product scene, pause a running round and verify that returning to the app leaves it paused until Resume is called. Check both a cleared round and a timed failure.
 5. Record the revision, scene and result. If only source is available, mark the check as source review.
 
 Revision 9 has no assembled Unity project or runnable scene in that folder. Use its dependency list and source record to guide an integration review.
