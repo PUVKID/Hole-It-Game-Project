@@ -50,9 +50,7 @@ Core loop preserved / strengthened:
 
 ## First open
 
-1.
-
-Extract to an ASCII-only path such as `C:\UnityProjects\HoleIt_Source`.
+1. Extract to an ASCII-only path such as `C:\UnityProjects\HoleIt_Source`.
 2. Open the folder containing `Assets`, `Packages`, and `ProjectSettings` in Unity Hub (Unity `6000.3.6f1`).
 3.
 

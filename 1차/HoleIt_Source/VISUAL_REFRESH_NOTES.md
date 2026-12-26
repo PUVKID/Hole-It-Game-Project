@@ -16,9 +16,7 @@
 
 ## Apply to an existing copy
 
-1.
-
-Back up the Unity project first.
+1. Back up the Unity project first.
 2. Extract the patch archive into the project root and overwrite matching files under `Assets/`.
 3. Open Unity 6000.3.6f1 and wait for scripts to compile.
 4. Import TMP Essential Resources if Unity asks for them (`Window > TextMeshPro > Import TMP Essential Resources`).
