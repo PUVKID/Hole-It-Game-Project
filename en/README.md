@@ -118,7 +118,7 @@ Documents game implementations and changes across revisions 1–8.
 | **How do I run it?** | [Prerequisites and execution constraints](#quick-start) |
 
 <a name="preview"></a>
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 <a name="-입력처리출력"></a>
 <a id="입력처리출력"></a>
 
@@ -163,7 +163,7 @@ flowchart LR
     B --> I[Screen and status indicators]
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 <a name="-저장소-구성"></a>
 <a id="저장소-구성"></a>
 
@@ -262,7 +262,7 @@ Revision 8 `ReferenceGrowthProgress` accumulates collection scores and applies t
 
 Some implementation comments record referenced original data and RVAs. The Android build script's 500MB condition checks the size of the package including all assets.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 <a name="-빠른-시작"></a>
 <a id="빠른-시작"></a>
 
@@ -284,7 +284,7 @@ Besides the source, the build requires that revision's scenes, assets, and proje
 
 The script also checks the APK size condition for the original package including all assets.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 <a name="-게임-데이터와-설정"></a>
 <a id="게임-데이터와-설정"></a>
 
