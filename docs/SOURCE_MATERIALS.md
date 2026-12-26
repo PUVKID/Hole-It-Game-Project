@@ -338,7 +338,7 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 
 전체 차수의 공개 파일은 각 차수 비교 명세에 별도로 있습니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a name="-핵심-기능과-보존-범위"></a>
 
@@ -374,7 +374,7 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 | **처리** | 원래 경로·출처·파일 대응을 찾아 읽기 |
 | **출력** | 기능 소스·개발 도구·설명 문서의 보존 목록 |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a name="️-화면과-사용-흐름"></a>
 
@@ -386,7 +386,7 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 2. 연결된 코드와 해당 차수의 설명을 함께 읽습니다.
 3. 보조 도구와 제품 실행 코드를 구분하고 필요한 입력을 확인합니다.
 
-<a name="structure"></a>
+<div id="structure"></div>
 
 <a name="-실제-자료-구성"></a>
 
@@ -412,7 +412,7 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 | **[9차/work/export_reference_content.py](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4/9%EC%B0%A8/work/export_reference_content.py)** | 정의: `resolve`, `vec`, `texture`, `material`, `mesh`, `walk` |
 | **[9차/work/export_reference_style.py](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4/9%EC%B0%A8/work/export_reference_style.py)** | 소스 본문과 설정을 함께 읽는 구성요소 |
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a name="-설치-환경과-실행사용법"></a>
 
@@ -424,7 +424,7 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 
 아래 원본 목록에서 필요한 파일을 고른 뒤 해당 차수의 실행 안내와 대조합니다. 검증·캐시 정리·복구·배포 도구에는 원래 경로와 기존 증거가 필요할 수 있으므로 일괄 실행하지 않습니다.
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a name="-처리-결과와-출력-읽기"></a>
 
@@ -443,7 +443,7 @@ ZIP은 중앙 목록과 경로 탈출·링크·암호화·크기 경계를 검�
 | **한 폴더로 실행되지 않음** | 이 묶음은 여러 작업 시점의 보존 자료이며 단일 배포 제품이 아닙니다. |
 | **이전 파일과 내용이 다름** | 원래 차수·경로·해시와 전체 비교를 함께 확인합니다. |
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a name="-직전-자료와-전체-비교"></a>
 
