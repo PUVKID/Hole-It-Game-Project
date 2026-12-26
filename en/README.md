@@ -28,11 +28,11 @@ A Unity game in which you grow by absorbing objects.
 
 | Level | What this guide covers |
 | :--- | :--- |
-| **[Level 1 · Beginner](docs/levels/level1.md)**<br>[한국어](../docs/읽기안내/레벨1.md) | Unfamiliar terms explained alongside actual behavior, examples, and easily misunderstood limits. |
-| **[Level 2 · Explorer](docs/levels/level2.md)**<br>[한국어](../docs/읽기안내/레벨2.md) | Inputs, processing, outputs, connections between features, and changes across revisions. |
-| **[Level 3 · Practitioner](docs/levels/level3.md)**<br>[한국어](../docs/읽기안내/레벨3.md) | Prerequisites, usage steps, settings, results, and how to check failures. |
-| **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/읽기안내/레벨4.md) | Module design, state transitions, verification boundaries, and implementation choices. |
-| **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/읽기안내/레벨5.md) | Actual code, protocols, settings, full comparisons, and measurement evidence. |
+| **[Level 1 · Beginner](docs/levels/level1.md)**<br>[한국어](../docs/읽기안내/레벨1.md) | Distinguish a playable build from the C# scripts archived in Revision 9. |
+| **[Level 2 · Explorer](docs/levels/level2.md)**<br>[한국어](../docs/읽기안내/레벨2.md) | Compare the early manager structure with the later split of responsibilities across ReferenceGame. |
+| **[Level 3 · Practitioner](docs/levels/level3.md)**<br>[한국어](../docs/읽기안내/레벨3.md) | Identify the Unity project and dependencies needed to run the archived Revision 9 scripts. |
+| **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/읽기안내/레벨4.md) | Trace staged activation and delayed growth in Revision 8 alongside input, physics and mission state. |
+| **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/읽기안내/레벨5.md) | Inspect scoring, growth and mission progress during overlapping collisions or rapid pickups. |
 
 Every guide covers the same project and all revisions. The existing detailed body is retained below.
 <!-- project-levels:end -->
