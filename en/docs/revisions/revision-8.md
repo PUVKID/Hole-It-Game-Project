@@ -1,5 +1,7 @@
 # Revision 8 · Collection triggers and delayed growth
 
+The [README bundled with the source](../../../8%EC%B0%A8/Source/README.txt) still carries the “Edition 7” heading from the prior revision. The changes and checks below apply to revision 8.
+
 [Project overview](../../README.md) · [한국어 · 8차](../../../docs/versions/8%EC%B0%A8.md) · [Revision index](../../../docs/VERSIONS.md)
 
 Objects report entry to and exit from the hole’s collection trigger. Growth follows after a short delay, with its progress shown in an open ring.
