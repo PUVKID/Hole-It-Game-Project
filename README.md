@@ -397,4 +397,4 @@ Android 성능과 일반 조이스틱 플레이는 별도로 평가합니다.
 
 [원문 이미지·차수별 출처·파일 해시](docs/IMAGE_MATERIALS.md)에서 화면과 합성 테스트 입력을 확인할 수 있습니다.
 
-[전체 차수와 자료](docs/REVISION_INDEX.md)
+[전체 차수와 자료](docs/REVISION_INDEX.md) · [English revision index](en/docs/REVISION_INDEX.md)

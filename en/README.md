@@ -414,4 +414,4 @@ Each description distinguishes partial materials from actual product versions.
 
 [Original images, revision-specific sources, and file hashes (Korean source)](../docs/IMAGE_MATERIALS.md) provide screens and synthetic test inputs.
 
-[All revisions and materials (Korean source)](../docs/REVISION_INDEX.md)
+[All revisions and materials (Korean source)](../docs/REVISION_INDEX.md) · [English revision index](docs/REVISION_INDEX.md)
