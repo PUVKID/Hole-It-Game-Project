@@ -20,7 +20,7 @@ The controls and timing changed across revisions. Revision 4 documents the persi
 | Growth indicator | When the hole is ready to reach larger objects. |
 | Timer | Whether the round is running and how much time remains. |
 
-The revision 9 archive contains eight C# scripts for review. Use the matching playable build or Unity project if you want to try a round.
+The revision 9 archive contains eight C# scripts for review. This GitHub repository does not provide a playable build. To try a round, you need a separate playable build or the complete Unity project for that revision.
 
 [Full project guide](../../README.md) · [Korean level 1](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)
 
