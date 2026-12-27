@@ -23,4 +23,4 @@
 | **7차** | [자료 폴더](../7%EC%B0%A8) | [상세 설명](versions/7%EC%B0%A8.md) · [English](../en/docs/revisions/revision-7.md) | [전체 비교·범위](revision-audit/7%EC%B0%A8.md) |
 | **8차** | [자료 폴더](../8%EC%B0%A8) | [상세 설명](versions/8%EC%B0%A8.md) · [English](../en/docs/revisions/revision-8.md) | [전체 비교·범위](revision-audit/8%EC%B0%A8.md) |
 | **9차** | [자료 폴더](../9%EC%B0%A8) | [상세 설명](versions/9%EC%B0%A8.md) · [English](../en/docs/revisions/revision-9.md) | [전체 비교·범위](revision-audit/9%EC%B0%A8.md) |
-| **고유 작업 코드·문서** | [자료 폴더](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) | [상세 설명](SOURCE_MATERIALS.md) | [전체 비교·범위](SOURCE_MATERIALS.md) |
+| **고유 작업 코드·문서** | [자료 폴더](../%EB%B3%B4%EC%A1%B4%EC%9E%90%EB%A3%8C/%EC%9E%91%EC%97%85%EC%86%8C%EC%8A%A4) | [상세 설명](SOURCE_MATERIALS.md) · [영어로 읽기](../en/docs/revisions/source-materials.md) | [전체 비교·범위](SOURCE_MATERIALS.md) |
