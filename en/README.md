@@ -149,7 +149,7 @@ It contains multiple revisions of game code, from the early `GameManager` and mi
 | **Currency and hearts** | Coin, booster, and heart holdings and updates |
 | **Daily attendance** | One claim per local date and a cumulative cycle |
 
-![Flow diagram · Touch input → Game state → Movement and physics → Absorption and growth → Level progression → Profile and currency → Local date](../docs/images/portfolio-flow/bc9a21763b71f914.png)
+![Flow diagram elements: Touch input, Game state, Movement and physics, Absorption and growth, Level progression, Profile and currency, Local date](../docs/images/portfolio-flow/bc9a21763b71f914.png)
 
 <details>
 <summary>Mermaid source</summary>
