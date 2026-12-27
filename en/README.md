@@ -33,8 +33,6 @@ A Unity game in which you grow by absorbing objects.
 | **[Level 3 · Practitioner](docs/levels/level3.md)**<br>[한국어](../docs/읽기안내/레벨3.md) | Identify the Unity project and dependencies needed to run the archived Revision 9 scripts. |
 | **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/읽기안내/레벨4.md) | Trace staged activation and delayed growth in Revision 8 alongside input, physics and mission state. |
 | **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/읽기안내/레벨5.md) | Inspect scoring, growth and mission progress during overlapping collisions or rapid pickups. |
-
-Every guide covers the same project and all revisions. The existing detailed body is retained below.
 <!-- project-levels:end -->
 
 **Technical category:** Game programming › Unity gameplay › physics, absorption, growth, and state
